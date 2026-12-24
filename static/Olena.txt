@@ -1,0 +1,21 @@
+Олена Коваль
+Python Developer
+Місто: Львів
+olena@example.org | +380 00 123 45 67
+github.com/example-olena
+
+Навички
+Python, FastAPI, PostgreSQL, Git, Docker
+
+Досвід роботи
+2023–2025 | Python Developer | Example Studio
+Розробляла API для обліку замовлень.
+
+Освіта
+2019–2023 | Комп’ютерні науки | Прикладний університет
+
+Мови
+Українська — рідна, English — B2
+
+Проєкти
+BookFlow — каталог книжок з пошуком за ISBN.

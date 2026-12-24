@@ -1,0 +1,5 @@
+﻿method,TP,FP,FN,precision,recall,micro_F1,seconds
+rules,27,0,0,1.0,1.0,1.0,0.005
+simple,20,0,7,1.0,0.741,0.851,3.167
+llm,21,3,6,0.875,0.778,0.824,3.323
+hybrid,27,0,0,1.0,1.0,1.0,3.042

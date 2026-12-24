@@ -1,0 +1,5756 @@
+{
+  "count": 20,
+  "model": "qwen2.5:1.5b",
+  "summary": [
+    [
+      "rules",
+      49,
+      7,
+      63,
+      0.875,
+      0.438,
+      0.583,
+      0.0
+    ],
+    [
+      "simple",
+      87,
+      13,
+      25,
+      0.87,
+      0.777,
+      0.821,
+      1.317
+    ],
+    [
+      "llm",
+      86,
+      6,
+      26,
+      0.935,
+      0.768,
+      0.843,
+      1.566
+    ],
+    [
+      "hybrid",
+      87,
+      6,
+      25,
+      0.935,
+      0.777,
+      0.849,
+      1.58
+    ]
+  ],
+  "rows": [
+    {
+      "sample": 1,
+      "mode": "rules",
+      "warnings": [],
+      "text": "Данило Ярема / Інженер звуку\nРівне • dy@example.net\nЗапис подкастів у студії з 2021 року.\nІнструменти: Reaper та Audacity.",
+      "gold": {
+        "name": [
+          "Данило Ярема"
+        ],
+        "role": [
+          "Інженер звуку"
+        ],
+        "location": [
+          "Рівне"
+        ],
+        "email": [
+          "dy@example.net"
+        ],
+        "skills": [
+          "Reaper",
+          "Audacity"
+        ]
+      },
+      "fields": {
+        "name": [],
+        "role": [
+          {
+            "value": "Данило Ярема / Інженер звуку",
+            "line": 0,
+            "source": "rules"
+          }
+        ],
+        "email": [
+          {
+            "value": "dy@example.net",
+            "line": 1,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 1,
+      "fp": 1,
+      "fn": 5,
+      "seconds": 0.0
+    },
+    {
+      "sample": 1,
+      "mode": "simple",
+      "warnings": [],
+      "text": "Данило Ярема / Інженер звуку\nРівне • dy@example.net\nЗапис подкастів у студії з 2021 року.\nІнструменти: Reaper та Audacity.",
+      "gold": {
+        "name": [
+          "Данило Ярема"
+        ],
+        "role": [
+          "Інженер звуку"
+        ],
+        "location": [
+          "Рівне"
+        ],
+        "email": [
+          "dy@example.net"
+        ],
+        "skills": [
+          "Reaper",
+          "Audacity"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Данило Ярема",
+            "line": 0,
+            "source": "simple"
+          }
+        ],
+        "role": [
+          {
+            "value": "Інженер звуку",
+            "line": 0,
+            "source": "simple"
+          }
+        ],
+        "email": [
+          {
+            "value": "dy@example.net",
+            "line": 1,
+            "source": "simple"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Рівне",
+            "line": 1,
+            "source": "simple"
+          }
+        ],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 4,
+      "fp": 0,
+      "fn": 2,
+      "seconds": 1.125
+    },
+    {
+      "sample": 1,
+      "mode": "llm",
+      "warnings": [],
+      "text": "Данило Ярема / Інженер звуку\nРівне • dy@example.net\nЗапис подкастів у студії з 2021 року.\nІнструменти: Reaper та Audacity.",
+      "gold": {
+        "name": [
+          "Данило Ярема"
+        ],
+        "role": [
+          "Інженер звуку"
+        ],
+        "location": [
+          "Рівне"
+        ],
+        "email": [
+          "dy@example.net"
+        ],
+        "skills": [
+          "Reaper",
+          "Audacity"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Данило Ярема",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "Інженер звуку",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "email": [
+          {
+            "value": "dy@example.net",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Рівне",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "Reaper",
+            "line": 3,
+            "source": "llm"
+          },
+          {
+            "value": "Audacity",
+            "line": 3,
+            "source": "llm"
+          }
+        ],
+        "languages": [],
+        "experience": [
+          {
+            "value": "Запис подкастів у студії з 2021 року.",
+            "line": 2,
+            "source": "llm"
+          }
+        ],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "seconds": 1.829
+    },
+    {
+      "sample": 1,
+      "mode": "hybrid",
+      "warnings": [],
+      "text": "Данило Ярема / Інженер звуку\nРівне • dy@example.net\nЗапис подкастів у студії з 2021 року.\nІнструменти: Reaper та Audacity.",
+      "gold": {
+        "name": [
+          "Данило Ярема"
+        ],
+        "role": [
+          "Інженер звуку"
+        ],
+        "location": [
+          "Рівне"
+        ],
+        "email": [
+          "dy@example.net"
+        ],
+        "skills": [
+          "Reaper",
+          "Audacity"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Данило Ярема",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "Інженер звуку",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "email": [
+          {
+            "value": "dy@example.net",
+            "line": 1,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Рівне",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "Reaper",
+            "line": 3,
+            "source": "llm"
+          },
+          {
+            "value": "Audacity",
+            "line": 3,
+            "source": "llm"
+          }
+        ],
+        "languages": [],
+        "experience": [
+          {
+            "value": "Запис подкастів у студії з 2021 року.",
+            "line": 2,
+            "source": "llm"
+          }
+        ],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "seconds": 1.781
+    },
+    {
+      "sample": 2,
+      "mode": "simple",
+      "warnings": [],
+      "text": "Copy Editor\nNina Cooper\nBased in Bath, UK\nnina@example.net\nDaily tools include WordPress and Notion.",
+      "gold": {
+        "name": [
+          "Nina Cooper"
+        ],
+        "role": [
+          "Copy Editor"
+        ],
+        "location": [
+          "Bath"
+        ],
+        "email": [
+          "nina@example.net"
+        ],
+        "skills": [
+          "WordPress",
+          "Notion"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Nina Cooper",
+            "line": 1,
+            "source": "simple"
+          }
+        ],
+        "role": [
+          {
+            "value": "Copy Editor",
+            "line": 0,
+            "source": "simple"
+          }
+        ],
+        "email": [
+          {
+            "value": "nina@example.net",
+            "line": 3,
+            "source": "simple"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Bath",
+            "line": 2,
+            "source": "simple",
+            "raw": "Bath, UK"
+          }
+        ],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 4,
+      "fp": 0,
+      "fn": 2,
+      "seconds": 1.531
+    },
+    {
+      "sample": 2,
+      "mode": "llm",
+      "warnings": [],
+      "text": "Copy Editor\nNina Cooper\nBased in Bath, UK\nnina@example.net\nDaily tools include WordPress and Notion.",
+      "gold": {
+        "name": [
+          "Nina Cooper"
+        ],
+        "role": [
+          "Copy Editor"
+        ],
+        "location": [
+          "Bath"
+        ],
+        "email": [
+          "nina@example.net"
+        ],
+        "skills": [
+          "WordPress",
+          "Notion"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Nina Cooper",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "role": [],
+        "email": [
+          {
+            "value": "nina@example.net",
+            "line": 3,
+            "source": "llm"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Bath",
+            "line": 2,
+            "source": "llm",
+            "raw": "Bath, UK"
+          }
+        ],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [
+          {
+            "value": "Copy Editor",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 3,
+      "fp": 0,
+      "fn": 3,
+      "seconds": 1.234
+    },
+    {
+      "sample": 2,
+      "mode": "hybrid",
+      "warnings": [],
+      "text": "Copy Editor\nNina Cooper\nBased in Bath, UK\nnina@example.net\nDaily tools include WordPress and Notion.",
+      "gold": {
+        "name": [
+          "Nina Cooper"
+        ],
+        "role": [
+          "Copy Editor"
+        ],
+        "location": [
+          "Bath"
+        ],
+        "email": [
+          "nina@example.net"
+        ],
+        "skills": [
+          "WordPress",
+          "Notion"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Nina Cooper",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "role": [],
+        "email": [
+          {
+            "value": "nina@example.net",
+            "line": 3,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Bath",
+            "line": 2,
+            "source": "llm",
+            "raw": "Bath, UK"
+          }
+        ],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 3,
+      "fp": 0,
+      "fn": 3,
+      "seconds": 1.985
+    },
+    {
+      "sample": 2,
+      "mode": "rules",
+      "warnings": [],
+      "text": "Copy Editor\nNina Cooper\nBased in Bath, UK\nnina@example.net\nDaily tools include WordPress and Notion.",
+      "gold": {
+        "name": [
+          "Nina Cooper"
+        ],
+        "role": [
+          "Copy Editor"
+        ],
+        "location": [
+          "Bath"
+        ],
+        "email": [
+          "nina@example.net"
+        ],
+        "skills": [
+          "WordPress",
+          "Notion"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Copy Editor",
+            "line": 0,
+            "source": "rules"
+          }
+        ],
+        "role": [],
+        "email": [
+          {
+            "value": "nina@example.net",
+            "line": 3,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 1,
+      "fp": 1,
+      "fn": 5,
+      "seconds": 0.0
+    },
+    {
+      "sample": 3,
+      "mode": "llm",
+      "warnings": [],
+      "text": "Логіст — Марта Литвин\nКонтакти\nм. Кременчук\n+1 202 555 0144\nКлючові навички: SAP; Excel\nДосвід роботи\n2020–2024 | Логіст | Приклад",
+      "gold": {
+        "name": [
+          "Марта Литвин"
+        ],
+        "role": [
+          "Логіст"
+        ],
+        "location": [
+          "Кременчук"
+        ],
+        "email": [],
+        "skills": [
+          "SAP",
+          "Excel"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Логіст",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [],
+        "email": [],
+        "phone": [
+          {
+            "value": "+12025550144",
+            "line": 3,
+            "source": "llm",
+            "raw": "+1 202 555 0144"
+          }
+        ],
+        "location": [
+          {
+            "value": "Кременчук",
+            "line": 2,
+            "source": "llm"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "SAP",
+            "line": 4,
+            "source": "llm"
+          },
+          {
+            "value": "Excel",
+            "line": 4,
+            "source": "llm"
+          }
+        ],
+        "languages": [],
+        "experience": [
+          {
+            "value": "2020–2024 | Логіст | Приклад",
+            "line": 6,
+            "source": "llm"
+          }
+        ],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 3,
+      "fp": 1,
+      "fn": 2,
+      "seconds": 1.578
+    },
+    {
+      "sample": 3,
+      "mode": "hybrid",
+      "warnings": [],
+      "text": "Логіст — Марта Литвин\nКонтакти\nм. Кременчук\n+1 202 555 0144\nКлючові навички: SAP; Excel\nДосвід роботи\n2020–2024 | Логіст | Приклад",
+      "gold": {
+        "name": [
+          "Марта Литвин"
+        ],
+        "role": [
+          "Логіст"
+        ],
+        "location": [
+          "Кременчук"
+        ],
+        "email": [],
+        "skills": [
+          "SAP",
+          "Excel"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Логіст",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [],
+        "email": [],
+        "phone": [
+          {
+            "value": "+12025550144",
+            "line": 3,
+            "source": "rules",
+            "raw": "+1 202 555 0144"
+          }
+        ],
+        "location": [
+          {
+            "value": "Кременчук",
+            "line": 2,
+            "source": "llm"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "SAP",
+            "line": 4,
+            "source": "rules"
+          },
+          {
+            "value": "Excel",
+            "line": 4,
+            "source": "rules"
+          }
+        ],
+        "languages": [],
+        "experience": [
+          {
+            "value": "2020–2024 | Логіст | Приклад",
+            "line": 6,
+            "source": "rules"
+          }
+        ],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 3,
+      "fp": 1,
+      "fn": 2,
+      "seconds": 1.547
+    },
+    {
+      "sample": 3,
+      "mode": "rules",
+      "warnings": [],
+      "text": "Логіст — Марта Литвин\nКонтакти\nм. Кременчук\n+1 202 555 0144\nКлючові навички: SAP; Excel\nДосвід роботи\n2020–2024 | Логіст | Приклад",
+      "gold": {
+        "name": [
+          "Марта Литвин"
+        ],
+        "role": [
+          "Логіст"
+        ],
+        "location": [
+          "Кременчук"
+        ],
+        "email": [],
+        "skills": [
+          "SAP",
+          "Excel"
+        ]
+      },
+      "fields": {
+        "name": [],
+        "role": [],
+        "email": [],
+        "phone": [
+          {
+            "value": "+12025550144",
+            "line": 3,
+            "source": "rules",
+            "raw": "+1 202 555 0144"
+          }
+        ],
+        "location": [],
+        "links": [],
+        "skills": [
+          {
+            "value": "SAP",
+            "line": 4,
+            "source": "rules"
+          },
+          {
+            "value": "Excel",
+            "line": 4,
+            "source": "rules"
+          }
+        ],
+        "languages": [],
+        "experience": [
+          {
+            "value": "2020–2024 | Логіст | Приклад",
+            "line": 6,
+            "source": "rules"
+          }
+        ],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 2,
+      "fp": 0,
+      "fn": 3,
+      "seconds": 0.0
+    },
+    {
+      "sample": 3,
+      "mode": "simple",
+      "warnings": [],
+      "text": "Логіст — Марта Литвин\nКонтакти\nм. Кременчук\n+1 202 555 0144\nКлючові навички: SAP; Excel\nДосвід роботи\n2020–2024 | Логіст | Приклад",
+      "gold": {
+        "name": [
+          "Марта Литвин"
+        ],
+        "role": [
+          "Логіст"
+        ],
+        "location": [
+          "Кременчук"
+        ],
+        "email": [],
+        "skills": [
+          "SAP",
+          "Excel"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Логіст",
+            "line": 0,
+            "source": "simple"
+          }
+        ],
+        "role": [
+          {
+            "value": "Марта Литвин",
+            "line": 0,
+            "source": "simple"
+          }
+        ],
+        "email": [],
+        "phone": [
+          {
+            "value": "+12025550144",
+            "line": 3,
+            "source": "simple",
+            "raw": "+1 202 555 0144"
+          }
+        ],
+        "location": [
+          {
+            "value": "Кременчук",
+            "line": 2,
+            "source": "simple",
+            "raw": "м. Кременчук"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "SAP",
+            "line": 4,
+            "source": "simple"
+          },
+          {
+            "value": "Excel",
+            "line": 4,
+            "source": "simple"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 3,
+      "fp": 2,
+      "fn": 2,
+      "seconds": 1.312
+    },
+    {
+      "sample": 4,
+      "mode": "hybrid",
+      "warnings": [],
+      "text": "Ray Patel\nField Technician\nLeeds, UK • ray.p@example.net\nCore competencies\nQGIS\nGPS\nEducation\nSurveying, 2019",
+      "gold": {
+        "name": [
+          "Ray Patel"
+        ],
+        "role": [
+          "Field Technician"
+        ],
+        "location": [
+          "Leeds"
+        ],
+        "email": [
+          "ray.p@example.net"
+        ],
+        "skills": [
+          "QGIS",
+          "GPS"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Ray Patel",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [],
+        "email": [
+          {
+            "value": "ray.p@example.net",
+            "line": 2,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Leeds",
+            "line": 2,
+            "source": "llm",
+            "raw": "Leeds, UK"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "QGIS",
+            "line": 4,
+            "source": "rules"
+          },
+          {
+            "value": "GPS",
+            "line": 5,
+            "source": "rules"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [
+          {
+            "value": "Surveying, 2019",
+            "line": 7,
+            "source": "rules"
+          }
+        ],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 5,
+      "fp": 0,
+      "fn": 1,
+      "seconds": 1.516
+    },
+    {
+      "sample": 4,
+      "mode": "rules",
+      "warnings": [],
+      "text": "Ray Patel\nField Technician\nLeeds, UK • ray.p@example.net\nCore competencies\nQGIS\nGPS\nEducation\nSurveying, 2019",
+      "gold": {
+        "name": [
+          "Ray Patel"
+        ],
+        "role": [
+          "Field Technician"
+        ],
+        "location": [
+          "Leeds"
+        ],
+        "email": [
+          "ray.p@example.net"
+        ],
+        "skills": [
+          "QGIS",
+          "GPS"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Ray Patel",
+            "line": 0,
+            "source": "rules"
+          }
+        ],
+        "role": [],
+        "email": [
+          {
+            "value": "ray.p@example.net",
+            "line": 2,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [],
+        "links": [],
+        "skills": [
+          {
+            "value": "QGIS",
+            "line": 4,
+            "source": "rules"
+          },
+          {
+            "value": "GPS",
+            "line": 5,
+            "source": "rules"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [
+          {
+            "value": "Surveying, 2019",
+            "line": 7,
+            "source": "rules"
+          }
+        ],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 4,
+      "fp": 0,
+      "fn": 2,
+      "seconds": 0.0
+    },
+    {
+      "sample": 4,
+      "mode": "simple",
+      "warnings": [],
+      "text": "Ray Patel\nField Technician\nLeeds, UK • ray.p@example.net\nCore competencies\nQGIS\nGPS\nEducation\nSurveying, 2019",
+      "gold": {
+        "name": [
+          "Ray Patel"
+        ],
+        "role": [
+          "Field Technician"
+        ],
+        "location": [
+          "Leeds"
+        ],
+        "email": [
+          "ray.p@example.net"
+        ],
+        "skills": [
+          "QGIS",
+          "GPS"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Ray Patel",
+            "line": 0,
+            "source": "simple"
+          }
+        ],
+        "role": [
+          {
+            "value": "Field Technician",
+            "line": 1,
+            "source": "simple"
+          }
+        ],
+        "email": [
+          {
+            "value": "ray.p@example.net",
+            "line": 2,
+            "source": "simple"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Leeds",
+            "line": 2,
+            "source": "simple",
+            "raw": "Leeds, UK"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "QGIS",
+            "line": 4,
+            "source": "simple"
+          },
+          {
+            "value": "GPS",
+            "line": 5,
+            "source": "simple"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "seconds": 1.312
+    },
+    {
+      "sample": 4,
+      "mode": "llm",
+      "warnings": [],
+      "text": "Ray Patel\nField Technician\nLeeds, UK • ray.p@example.net\nCore competencies\nQGIS\nGPS\nEducation\nSurveying, 2019",
+      "gold": {
+        "name": [
+          "Ray Patel"
+        ],
+        "role": [
+          "Field Technician"
+        ],
+        "location": [
+          "Leeds"
+        ],
+        "email": [
+          "ray.p@example.net"
+        ],
+        "skills": [
+          "QGIS",
+          "GPS"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Ray Patel",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [],
+        "email": [
+          {
+            "value": "ray.p@example.net",
+            "line": 2,
+            "source": "llm"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Leeds",
+            "line": 2,
+            "source": "llm",
+            "raw": "Leeds, UK"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "QGIS",
+            "line": 4,
+            "source": "llm"
+          },
+          {
+            "value": "GPS",
+            "line": 5,
+            "source": "llm"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [
+          {
+            "value": "Surveying, 2019",
+            "line": 7,
+            "source": "llm"
+          }
+        ],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 5,
+      "fp": 0,
+      "fn": 1,
+      "seconds": 1.563
+    },
+    {
+      "sample": 5,
+      "mode": "rules",
+      "warnings": [],
+      "text": "Наталія Кравець\nПортфоліо / Фотограф\nПроживаю у місті Полтава.\nphoto@example.net\nРетушую знімки в Lightroom і Photoshop.",
+      "gold": {
+        "name": [
+          "Наталія Кравець"
+        ],
+        "role": [
+          "Фотограф"
+        ],
+        "location": [
+          "Полтава"
+        ],
+        "email": [
+          "photo@example.net"
+        ],
+        "skills": [
+          "Lightroom",
+          "Photoshop"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Наталія Кравець",
+            "line": 0,
+            "source": "rules"
+          }
+        ],
+        "role": [],
+        "email": [
+          {
+            "value": "photo@example.net",
+            "line": 3,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 2,
+      "fp": 0,
+      "fn": 4,
+      "seconds": 0.0
+    },
+    {
+      "sample": 5,
+      "mode": "simple",
+      "warnings": [],
+      "text": "Наталія Кравець\nПортфоліо / Фотограф\nПроживаю у місті Полтава.\nphoto@example.net\nРетушую знімки в Lightroom і Photoshop.",
+      "gold": {
+        "name": [
+          "Наталія Кравець"
+        ],
+        "role": [
+          "Фотограф"
+        ],
+        "location": [
+          "Полтава"
+        ],
+        "email": [
+          "photo@example.net"
+        ],
+        "skills": [
+          "Lightroom",
+          "Photoshop"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Наталія Кравець",
+            "line": 0,
+            "source": "simple"
+          }
+        ],
+        "role": [
+          {
+            "value": "Портфоліо / Фотограф",
+            "line": 1,
+            "source": "simple"
+          }
+        ],
+        "email": [
+          {
+            "value": "photo@example.net",
+            "line": 3,
+            "source": "simple"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "місті Полтава.",
+            "line": 2,
+            "source": "simple"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "Ретушую знімки в Lightroom і Photoshop",
+            "line": 4,
+            "source": "simple"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 2,
+      "fp": 3,
+      "fn": 4,
+      "seconds": 1.047
+    },
+    {
+      "sample": 5,
+      "mode": "llm",
+      "warnings": [],
+      "text": "Наталія Кравець\nПортфоліо / Фотограф\nПроживаю у місті Полтава.\nphoto@example.net\nРетушую знімки в Lightroom і Photoshop.",
+      "gold": {
+        "name": [
+          "Наталія Кравець"
+        ],
+        "role": [
+          "Фотограф"
+        ],
+        "location": [
+          "Полтава"
+        ],
+        "email": [
+          "photo@example.net"
+        ],
+        "skills": [
+          "Lightroom",
+          "Photoshop"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Наталія Кравець",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [],
+        "email": [
+          {
+            "value": "photo@example.net",
+            "line": 3,
+            "source": "llm"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Полтава",
+            "line": 2,
+            "source": "llm"
+          }
+        ],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 3,
+      "fp": 0,
+      "fn": 3,
+      "seconds": 1.547
+    },
+    {
+      "sample": 5,
+      "mode": "hybrid",
+      "warnings": [],
+      "text": "Наталія Кравець\nПортфоліо / Фотограф\nПроживаю у місті Полтава.\nphoto@example.net\nРетушую знімки в Lightroom і Photoshop.",
+      "gold": {
+        "name": [
+          "Наталія Кравець"
+        ],
+        "role": [
+          "Фотограф"
+        ],
+        "location": [
+          "Полтава"
+        ],
+        "email": [
+          "photo@example.net"
+        ],
+        "skills": [
+          "Lightroom",
+          "Photoshop"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Наталія Кравець",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [],
+        "email": [
+          {
+            "value": "photo@example.net",
+            "line": 3,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Полтава",
+            "line": 2,
+            "source": "llm"
+          }
+        ],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 3,
+      "fp": 0,
+      "fn": 3,
+      "seconds": 1.484
+    },
+    {
+      "sample": 6,
+      "mode": "simple",
+      "warnings": [],
+      "text": "Ben Frost / Sales Lead\nRemote only\nContact: ben@example.net\nCRM stack: HubSpot, Salesforce\nExperience: 7 years",
+      "gold": {
+        "name": [
+          "Ben Frost"
+        ],
+        "role": [
+          "Sales Lead"
+        ],
+        "location": [],
+        "email": [
+          "ben@example.net"
+        ],
+        "skills": [
+          "HubSpot",
+          "Salesforce"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Ben Frost",
+            "line": 0,
+            "source": "simple"
+          }
+        ],
+        "role": [
+          {
+            "value": "Sales Lead",
+            "line": 0,
+            "source": "simple"
+          }
+        ],
+        "email": [
+          {
+            "value": "ben@example.net",
+            "line": 2,
+            "source": "simple"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Remote only",
+            "line": 1,
+            "source": "simple"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "Sales",
+            "line": 0,
+            "source": "simple"
+          },
+          {
+            "value": "CRM stack",
+            "line": 3,
+            "source": "simple"
+          },
+          {
+            "value": "HubSpot",
+            "line": 3,
+            "source": "simple"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 4,
+      "fp": 3,
+      "fn": 1,
+      "seconds": 1.016
+    },
+    {
+      "sample": 6,
+      "mode": "llm",
+      "warnings": [],
+      "text": "Ben Frost / Sales Lead\nRemote only\nContact: ben@example.net\nCRM stack: HubSpot, Salesforce\nExperience: 7 years",
+      "gold": {
+        "name": [
+          "Ben Frost"
+        ],
+        "role": [
+          "Sales Lead"
+        ],
+        "location": [],
+        "email": [
+          "ben@example.net"
+        ],
+        "skills": [
+          "HubSpot",
+          "Salesforce"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Ben Frost",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "Sales Lead",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "email": [
+          {
+            "value": "ben@example.net",
+            "line": 2,
+            "source": "llm"
+          }
+        ],
+        "phone": [],
+        "location": [],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "seconds": 1.25
+    },
+    {
+      "sample": 6,
+      "mode": "hybrid",
+      "warnings": [],
+      "text": "Ben Frost / Sales Lead\nRemote only\nContact: ben@example.net\nCRM stack: HubSpot, Salesforce\nExperience: 7 years",
+      "gold": {
+        "name": [
+          "Ben Frost"
+        ],
+        "role": [
+          "Sales Lead"
+        ],
+        "location": [],
+        "email": [
+          "ben@example.net"
+        ],
+        "skills": [
+          "HubSpot",
+          "Salesforce"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Ben Frost",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "Sales Lead",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "email": [
+          {
+            "value": "ben@example.net",
+            "line": 2,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [
+          {
+            "value": "7 years",
+            "line": 4,
+            "source": "rules"
+          }
+        ],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "seconds": 1.218
+    },
+    {
+      "sample": 6,
+      "mode": "rules",
+      "warnings": [],
+      "text": "Ben Frost / Sales Lead\nRemote only\nContact: ben@example.net\nCRM stack: HubSpot, Salesforce\nExperience: 7 years",
+      "gold": {
+        "name": [
+          "Ben Frost"
+        ],
+        "role": [
+          "Sales Lead"
+        ],
+        "location": [],
+        "email": [
+          "ben@example.net"
+        ],
+        "skills": [
+          "HubSpot",
+          "Salesforce"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Remote only",
+            "line": 1,
+            "source": "rules"
+          }
+        ],
+        "role": [],
+        "email": [
+          {
+            "value": "ben@example.net",
+            "line": 2,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [
+          {
+            "value": "7 years",
+            "line": 4,
+            "source": "rules"
+          }
+        ],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 1,
+      "fp": 1,
+      "fn": 4,
+      "seconds": 0.0
+    },
+    {
+      "sample": 7,
+      "mode": "llm",
+      "warnings": [],
+      "text": "Остап Чумак (Черкаси)\nВідеомонтажер\nЕлектронна пошта: ostap@example.net\nНавички:\n• Premiere Pro\n• DaVinci Resolve\nМови: українська",
+      "gold": {
+        "name": [
+          "Остап Чумак"
+        ],
+        "role": [
+          "Відеомонтажер"
+        ],
+        "location": [
+          "Черкаси"
+        ],
+        "email": [
+          "ostap@example.net"
+        ],
+        "skills": [
+          "Premiere Pro",
+          "DaVinci Resolve"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Остап Чумак",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "Відеомонтажер",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "email": [
+          {
+            "value": "ostap@example.net",
+            "line": 2,
+            "source": "llm"
+          }
+        ],
+        "phone": [],
+        "location": [],
+        "links": [],
+        "skills": [
+          {
+            "value": "Premiere Pro",
+            "line": 4,
+            "source": "llm"
+          },
+          {
+            "value": "DaVinci Resolve",
+            "line": 5,
+            "source": "llm"
+          }
+        ],
+        "languages": [
+          {
+            "value": "українська",
+            "line": 6,
+            "source": "llm"
+          }
+        ],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 5,
+      "fp": 0,
+      "fn": 1,
+      "seconds": 1.454
+    },
+    {
+      "sample": 7,
+      "mode": "hybrid",
+      "warnings": [],
+      "text": "Остап Чумак (Черкаси)\nВідеомонтажер\nЕлектронна пошта: ostap@example.net\nНавички:\n• Premiere Pro\n• DaVinci Resolve\nМови: українська",
+      "gold": {
+        "name": [
+          "Остап Чумак"
+        ],
+        "role": [
+          "Відеомонтажер"
+        ],
+        "location": [
+          "Черкаси"
+        ],
+        "email": [
+          "ostap@example.net"
+        ],
+        "skills": [
+          "Premiere Pro",
+          "DaVinci Resolve"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Остап Чумак",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "Відеомонтажер",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "email": [
+          {
+            "value": "ostap@example.net",
+            "line": 2,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Черкаси",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "Premiere Pro",
+            "line": 4,
+            "source": "rules"
+          },
+          {
+            "value": "DaVinci Resolve",
+            "line": 5,
+            "source": "rules"
+          }
+        ],
+        "languages": [
+          {
+            "value": "українська",
+            "line": 6,
+            "source": "rules"
+          }
+        ],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "seconds": 1.437
+    },
+    {
+      "sample": 7,
+      "mode": "rules",
+      "warnings": [],
+      "text": "Остап Чумак (Черкаси)\nВідеомонтажер\nЕлектронна пошта: ostap@example.net\nНавички:\n• Premiere Pro\n• DaVinci Resolve\nМови: українська",
+      "gold": {
+        "name": [
+          "Остап Чумак"
+        ],
+        "role": [
+          "Відеомонтажер"
+        ],
+        "location": [
+          "Черкаси"
+        ],
+        "email": [
+          "ostap@example.net"
+        ],
+        "skills": [
+          "Premiere Pro",
+          "DaVinci Resolve"
+        ]
+      },
+      "fields": {
+        "name": [],
+        "role": [],
+        "email": [
+          {
+            "value": "ostap@example.net",
+            "line": 2,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [],
+        "links": [],
+        "skills": [
+          {
+            "value": "Premiere Pro",
+            "line": 4,
+            "source": "rules"
+          },
+          {
+            "value": "DaVinci Resolve",
+            "line": 5,
+            "source": "rules"
+          }
+        ],
+        "languages": [
+          {
+            "value": "українська",
+            "line": 6,
+            "source": "rules"
+          }
+        ],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 3,
+      "fp": 0,
+      "fn": 3,
+      "seconds": 0.0
+    },
+    {
+      "sample": 7,
+      "mode": "simple",
+      "warnings": [],
+      "text": "Остап Чумак (Черкаси)\nВідеомонтажер\nЕлектронна пошта: ostap@example.net\nНавички:\n• Premiere Pro\n• DaVinci Resolve\nМови: українська",
+      "gold": {
+        "name": [
+          "Остап Чумак"
+        ],
+        "role": [
+          "Відеомонтажер"
+        ],
+        "location": [
+          "Черкаси"
+        ],
+        "email": [
+          "ostap@example.net"
+        ],
+        "skills": [
+          "Premiere Pro",
+          "DaVinci Resolve"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Остап Чумак (Черкаси)",
+            "line": 0,
+            "source": "simple"
+          }
+        ],
+        "role": [
+          {
+            "value": "Відеомонтажер",
+            "line": 1,
+            "source": "simple"
+          }
+        ],
+        "email": [
+          {
+            "value": "ostap@example.net",
+            "line": 2,
+            "source": "simple"
+          }
+        ],
+        "phone": [],
+        "location": [],
+        "links": [],
+        "skills": [
+          {
+            "value": "Premiere Pro",
+            "line": 4,
+            "source": "simple"
+          },
+          {
+            "value": "DaVinci Resolve",
+            "line": 5,
+            "source": "simple"
+          }
+        ],
+        "languages": [
+          {
+            "value": "українська",
+            "line": 6,
+            "source": "simple"
+          }
+        ],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 4,
+      "fp": 1,
+      "fn": 2,
+      "seconds": 1.39
+    },
+    {
+      "sample": 8,
+      "mode": "hybrid",
+      "warnings": [],
+      "text": "Full name: Skye Wang\nCurrent role: Ocean Scientist\nOffice: Perth\nsw@example.net\nI process survey data using MATLAB and R.",
+      "gold": {
+        "name": [
+          "Skye Wang"
+        ],
+        "role": [
+          "Ocean Scientist"
+        ],
+        "location": [
+          "Perth"
+        ],
+        "email": [
+          "sw@example.net"
+        ],
+        "skills": [
+          "MATLAB",
+          "R"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Skye Wang",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "Ocean Scientist",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "email": [
+          {
+            "value": "sw@example.net",
+            "line": 3,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Perth",
+            "line": 2,
+            "source": "llm"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "MATLAB",
+            "line": 4,
+            "source": "llm"
+          },
+          {
+            "value": "R",
+            "line": 4,
+            "source": "llm"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "seconds": 1.485
+    },
+    {
+      "sample": 8,
+      "mode": "rules",
+      "warnings": [],
+      "text": "Full name: Skye Wang\nCurrent role: Ocean Scientist\nOffice: Perth\nsw@example.net\nI process survey data using MATLAB and R.",
+      "gold": {
+        "name": [
+          "Skye Wang"
+        ],
+        "role": [
+          "Ocean Scientist"
+        ],
+        "location": [
+          "Perth"
+        ],
+        "email": [
+          "sw@example.net"
+        ],
+        "skills": [
+          "MATLAB",
+          "R"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Skye Wang",
+            "line": 0,
+            "source": "rules"
+          }
+        ],
+        "role": [],
+        "email": [
+          {
+            "value": "sw@example.net",
+            "line": 3,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 2,
+      "fp": 0,
+      "fn": 4,
+      "seconds": 0.0
+    },
+    {
+      "sample": 8,
+      "mode": "simple",
+      "warnings": [],
+      "text": "Full name: Skye Wang\nCurrent role: Ocean Scientist\nOffice: Perth\nsw@example.net\nI process survey data using MATLAB and R.",
+      "gold": {
+        "name": [
+          "Skye Wang"
+        ],
+        "role": [
+          "Ocean Scientist"
+        ],
+        "location": [
+          "Perth"
+        ],
+        "email": [
+          "sw@example.net"
+        ],
+        "skills": [
+          "MATLAB",
+          "R"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Skye Wang",
+            "line": 0,
+            "source": "simple"
+          }
+        ],
+        "role": [
+          {
+            "value": "Ocean Scientist",
+            "line": 1,
+            "source": "simple"
+          }
+        ],
+        "email": [
+          {
+            "value": "sw@example.net",
+            "line": 3,
+            "source": "simple"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Perth",
+            "line": 2,
+            "source": "simple"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "MATLAB",
+            "line": 4,
+            "source": "simple"
+          },
+          {
+            "value": "R",
+            "line": 4,
+            "source": "simple"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "seconds": 1.047
+    },
+    {
+      "sample": 8,
+      "mode": "llm",
+      "warnings": [],
+      "text": "Full name: Skye Wang\nCurrent role: Ocean Scientist\nOffice: Perth\nsw@example.net\nI process survey data using MATLAB and R.",
+      "gold": {
+        "name": [
+          "Skye Wang"
+        ],
+        "role": [
+          "Ocean Scientist"
+        ],
+        "location": [
+          "Perth"
+        ],
+        "email": [
+          "sw@example.net"
+        ],
+        "skills": [
+          "MATLAB",
+          "R"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Skye Wang",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "Ocean Scientist",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "email": [
+          {
+            "value": "sw@example.net",
+            "line": 3,
+            "source": "llm"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Perth",
+            "line": 2,
+            "source": "llm"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "MATLAB",
+            "line": 4,
+            "source": "llm"
+          },
+          {
+            "value": "R",
+            "line": 4,
+            "source": "llm"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "seconds": 1.625
+    },
+    {
+      "sample": 9,
+      "mode": "rules",
+      "warnings": [],
+      "text": "ПІБ: Алла Лис\nМісто: м. Ужгород\nСпеціальність: Перекладач\nalla@example.net\nПрофесійні інструменти — Trados / memoQ",
+      "gold": {
+        "name": [
+          "Алла Лис"
+        ],
+        "role": [
+          "Перекладач"
+        ],
+        "location": [
+          "Ужгород"
+        ],
+        "email": [
+          "alla@example.net"
+        ],
+        "skills": [
+          "Trados",
+          "memoQ"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Алла Лис",
+            "line": 0,
+            "source": "rules"
+          }
+        ],
+        "role": [],
+        "email": [
+          {
+            "value": "alla@example.net",
+            "line": 3,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Ужгород",
+            "line": 1,
+            "source": "rules",
+            "raw": "м. Ужгород"
+          }
+        ],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 3,
+      "fp": 0,
+      "fn": 3,
+      "seconds": 0.0
+    },
+    {
+      "sample": 9,
+      "mode": "simple",
+      "warnings": [],
+      "text": "ПІБ: Алла Лис\nМісто: м. Ужгород\nСпеціальність: Перекладач\nalla@example.net\nПрофесійні інструменти — Trados / memoQ",
+      "gold": {
+        "name": [
+          "Алла Лис"
+        ],
+        "role": [
+          "Перекладач"
+        ],
+        "location": [
+          "Ужгород"
+        ],
+        "email": [
+          "alla@example.net"
+        ],
+        "skills": [
+          "Trados",
+          "memoQ"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Алла",
+            "line": 0,
+            "source": "simple"
+          }
+        ],
+        "role": [
+          {
+            "value": "Перекладач",
+            "line": 2,
+            "source": "simple"
+          }
+        ],
+        "email": [
+          {
+            "value": "alla@example.net",
+            "line": 3,
+            "source": "simple"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Ужгород",
+            "line": 1,
+            "source": "simple",
+            "raw": "м. Ужгород"
+          }
+        ],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 3,
+      "fp": 1,
+      "fn": 3,
+      "seconds": 1.234
+    },
+    {
+      "sample": 9,
+      "mode": "llm",
+      "warnings": [],
+      "text": "ПІБ: Алла Лис\nМісто: м. Ужгород\nСпеціальність: Перекладач\nalla@example.net\nПрофесійні інструменти — Trados / memoQ",
+      "gold": {
+        "name": [
+          "Алла Лис"
+        ],
+        "role": [
+          "Перекладач"
+        ],
+        "location": [
+          "Ужгород"
+        ],
+        "email": [
+          "alla@example.net"
+        ],
+        "skills": [
+          "Trados",
+          "memoQ"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Алла",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [],
+        "email": [
+          {
+            "value": "alla@example.net",
+            "line": 3,
+            "source": "llm"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Ужгород",
+            "line": 1,
+            "source": "llm",
+            "raw": "м. Ужгород"
+          }
+        ],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [
+          {
+            "value": "Перекладач",
+            "line": 2,
+            "source": "llm"
+          }
+        ],
+        "education": [],
+        "certificates": [
+          {
+            "value": "Trados / memoQ",
+            "line": 4,
+            "source": "llm"
+          }
+        ],
+        "projects": []
+      },
+      "tp": 2,
+      "fp": 1,
+      "fn": 4,
+      "seconds": 1.641
+    },
+    {
+      "sample": 9,
+      "mode": "hybrid",
+      "warnings": [],
+      "text": "ПІБ: Алла Лис\nМісто: м. Ужгород\nСпеціальність: Перекладач\nalla@example.net\nПрофесійні інструменти — Trados / memoQ",
+      "gold": {
+        "name": [
+          "Алла Лис"
+        ],
+        "role": [
+          "Перекладач"
+        ],
+        "location": [
+          "Ужгород"
+        ],
+        "email": [
+          "alla@example.net"
+        ],
+        "skills": [
+          "Trados",
+          "memoQ"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Алла",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [],
+        "email": [
+          {
+            "value": "alla@example.net",
+            "line": 3,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Ужгород",
+            "line": 1,
+            "source": "rules",
+            "raw": "м. Ужгород"
+          }
+        ],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [
+          {
+            "value": "Trados / memoQ",
+            "line": 4,
+            "source": "llm"
+          }
+        ],
+        "projects": []
+      },
+      "tp": 2,
+      "fp": 1,
+      "fn": 4,
+      "seconds": 1.531
+    },
+    {
+      "sample": 10,
+      "mode": "simple",
+      "warnings": [],
+      "text": "Ali Green\nBaker based in Cork\nPhone +1 202 555 0139\nExperience\n2019–2024 | Baker | Town Bakery",
+      "gold": {
+        "name": [
+          "Ali Green"
+        ],
+        "role": [
+          "Baker"
+        ],
+        "location": [
+          "Cork"
+        ],
+        "email": [],
+        "skills": []
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Ali Green",
+            "line": 0,
+            "source": "simple"
+          }
+        ],
+        "role": [
+          {
+            "value": "Baker",
+            "line": 1,
+            "source": "simple"
+          }
+        ],
+        "email": [],
+        "phone": [
+          {
+            "value": "+12025550139",
+            "line": 2,
+            "source": "simple",
+            "raw": "+1 202 555 0139"
+          }
+        ],
+        "location": [
+          {
+            "value": "Cork",
+            "line": 1,
+            "source": "simple"
+          }
+        ],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "seconds": 1.14
+    },
+    {
+      "sample": 10,
+      "mode": "llm",
+      "warnings": [],
+      "text": "Ali Green\nBaker based in Cork\nPhone +1 202 555 0139\nExperience\n2019–2024 | Baker | Town Bakery",
+      "gold": {
+        "name": [
+          "Ali Green"
+        ],
+        "role": [
+          "Baker"
+        ],
+        "location": [
+          "Cork"
+        ],
+        "email": [],
+        "skills": []
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Ali Green",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "Baker",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "email": [],
+        "phone": [
+          {
+            "value": "+12025550139",
+            "line": 2,
+            "source": "llm",
+            "raw": "+1 202 555 0139"
+          }
+        ],
+        "location": [
+          {
+            "value": "Cork",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [
+          {
+            "value": "2019–2024 | Baker | Town Bakery",
+            "line": 4,
+            "source": "llm"
+          }
+        ],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "seconds": 1.329
+    },
+    {
+      "sample": 10,
+      "mode": "hybrid",
+      "warnings": [],
+      "text": "Ali Green\nBaker based in Cork\nPhone +1 202 555 0139\nExperience\n2019–2024 | Baker | Town Bakery",
+      "gold": {
+        "name": [
+          "Ali Green"
+        ],
+        "role": [
+          "Baker"
+        ],
+        "location": [
+          "Cork"
+        ],
+        "email": [],
+        "skills": []
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Ali Green",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "Baker",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "email": [],
+        "phone": [
+          {
+            "value": "+12025550139",
+            "line": 2,
+            "source": "rules",
+            "raw": "+1 202 555 0139"
+          }
+        ],
+        "location": [
+          {
+            "value": "Cork",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [
+          {
+            "value": "2019–2024 | Baker | Town Bakery",
+            "line": 4,
+            "source": "rules"
+          }
+        ],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "seconds": 1.281
+    },
+    {
+      "sample": 10,
+      "mode": "rules",
+      "warnings": [],
+      "text": "Ali Green\nBaker based in Cork\nPhone +1 202 555 0139\nExperience\n2019–2024 | Baker | Town Bakery",
+      "gold": {
+        "name": [
+          "Ali Green"
+        ],
+        "role": [
+          "Baker"
+        ],
+        "location": [
+          "Cork"
+        ],
+        "email": [],
+        "skills": []
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Ali Green",
+            "line": 0,
+            "source": "rules"
+          }
+        ],
+        "role": [],
+        "email": [],
+        "phone": [
+          {
+            "value": "+12025550139",
+            "line": 2,
+            "source": "rules",
+            "raw": "+1 202 555 0139"
+          }
+        ],
+        "location": [],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [
+          {
+            "value": "2019–2024 | Baker | Town Bakery",
+            "line": 4,
+            "source": "rules"
+          }
+        ],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 1,
+      "fp": 0,
+      "fn": 2,
+      "seconds": 0.0
+    },
+    {
+      "sample": 11,
+      "mode": "llm",
+      "warnings": [],
+      "text": "Кандидат: Іван Лісовий\nМеханік • Житомир\nivan@example.net\nТехнології: SolidWorks | AutoCAD\nОсвіта: машинобудування",
+      "gold": {
+        "name": [
+          "Іван Лісовий"
+        ],
+        "role": [
+          "Механік"
+        ],
+        "location": [
+          "Житомир"
+        ],
+        "email": [
+          "ivan@example.net"
+        ],
+        "skills": [
+          "SolidWorks",
+          "AutoCAD"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Іван Лісовий",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "механік",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "email": [
+          {
+            "value": "ivan@example.net",
+            "line": 2,
+            "source": "llm"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Житомир",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "SolidWorks",
+            "line": 3,
+            "source": "llm"
+          },
+          {
+            "value": "AutoCAD",
+            "line": 3,
+            "source": "llm"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [
+          {
+            "value": "Освіта: машинобудування",
+            "line": 4,
+            "source": "llm"
+          }
+        ],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "seconds": 1.797
+    },
+    {
+      "sample": 11,
+      "mode": "hybrid",
+      "warnings": [],
+      "text": "Кандидат: Іван Лісовий\nМеханік • Житомир\nivan@example.net\nТехнології: SolidWorks | AutoCAD\nОсвіта: машинобудування",
+      "gold": {
+        "name": [
+          "Іван Лісовий"
+        ],
+        "role": [
+          "Механік"
+        ],
+        "location": [
+          "Житомир"
+        ],
+        "email": [
+          "ivan@example.net"
+        ],
+        "skills": [
+          "SolidWorks",
+          "AutoCAD"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Іван Лісовий",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "механік",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "email": [
+          {
+            "value": "ivan@example.net",
+            "line": 2,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Житомир",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "SolidWorks",
+            "line": 3,
+            "source": "rules"
+          },
+          {
+            "value": "AutoCAD",
+            "line": 3,
+            "source": "rules"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [
+          {
+            "value": "машинобудування",
+            "line": 4,
+            "source": "rules"
+          },
+          {
+            "value": "Освіта: машинобудування",
+            "line": 4,
+            "source": "llm"
+          }
+        ],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "seconds": 1.782
+    },
+    {
+      "sample": 11,
+      "mode": "rules",
+      "warnings": [],
+      "text": "Кандидат: Іван Лісовий\nМеханік • Житомир\nivan@example.net\nТехнології: SolidWorks | AutoCAD\nОсвіта: машинобудування",
+      "gold": {
+        "name": [
+          "Іван Лісовий"
+        ],
+        "role": [
+          "Механік"
+        ],
+        "location": [
+          "Житомир"
+        ],
+        "email": [
+          "ivan@example.net"
+        ],
+        "skills": [
+          "SolidWorks",
+          "AutoCAD"
+        ]
+      },
+      "fields": {
+        "name": [],
+        "role": [],
+        "email": [
+          {
+            "value": "ivan@example.net",
+            "line": 2,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [],
+        "links": [],
+        "skills": [
+          {
+            "value": "SolidWorks",
+            "line": 3,
+            "source": "rules"
+          },
+          {
+            "value": "AutoCAD",
+            "line": 3,
+            "source": "rules"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [
+          {
+            "value": "машинобудування",
+            "line": 4,
+            "source": "rules"
+          }
+        ],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 3,
+      "fp": 0,
+      "fn": 3,
+      "seconds": 0.0
+    },
+    {
+      "sample": 11,
+      "mode": "simple",
+      "warnings": [],
+      "text": "Кандидат: Іван Лісовий\nМеханік • Житомир\nivan@example.net\nТехнології: SolidWorks | AutoCAD\nОсвіта: машинобудування",
+      "gold": {
+        "name": [
+          "Іван Лісовий"
+        ],
+        "role": [
+          "Механік"
+        ],
+        "location": [
+          "Житомир"
+        ],
+        "email": [
+          "ivan@example.net"
+        ],
+        "skills": [
+          "SolidWorks",
+          "AutoCAD"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Іван Лісовий",
+            "line": 0,
+            "source": "simple"
+          }
+        ],
+        "role": [
+          {
+            "value": "Механік",
+            "line": 1,
+            "source": "simple"
+          }
+        ],
+        "email": [
+          {
+            "value": "ivan@example.net",
+            "line": 2,
+            "source": "simple"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Житомир",
+            "line": 1,
+            "source": "simple"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "SolidWorks",
+            "line": 3,
+            "source": "simple"
+          },
+          {
+            "value": "AutoCAD",
+            "line": 3,
+            "source": "simple"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "seconds": 3.734
+    },
+    {
+      "sample": 12,
+      "mode": "hybrid",
+      "warnings": [],
+      "text": "Drew Price, Mobile Engineer\nYork / drew+ios@example.net\nTechnical skills: Swift; UIKit; Xcode\nProjects: Transit app",
+      "gold": {
+        "name": [
+          "Drew Price"
+        ],
+        "role": [
+          "Mobile Engineer"
+        ],
+        "location": [
+          "York"
+        ],
+        "email": [
+          "drew+ios@example.net"
+        ],
+        "skills": [
+          "Swift",
+          "UIKit",
+          "Xcode"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Drew Price",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "Mobile Engineer",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "email": [
+          {
+            "value": "drew+ios@example.net",
+            "line": 1,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "York",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "Swift",
+            "line": 2,
+            "source": "rules"
+          },
+          {
+            "value": "UIKit",
+            "line": 2,
+            "source": "rules"
+          },
+          {
+            "value": "Xcode",
+            "line": 2,
+            "source": "rules"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": [
+          {
+            "value": "Transit app",
+            "line": 3,
+            "source": "rules"
+          }
+        ]
+      },
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "seconds": 1.453
+    },
+    {
+      "sample": 12,
+      "mode": "rules",
+      "warnings": [],
+      "text": "Drew Price, Mobile Engineer\nYork / drew+ios@example.net\nTechnical skills: Swift; UIKit; Xcode\nProjects: Transit app",
+      "gold": {
+        "name": [
+          "Drew Price"
+        ],
+        "role": [
+          "Mobile Engineer"
+        ],
+        "location": [
+          "York"
+        ],
+        "email": [
+          "drew+ios@example.net"
+        ],
+        "skills": [
+          "Swift",
+          "UIKit",
+          "Xcode"
+        ]
+      },
+      "fields": {
+        "name": [],
+        "role": [
+          {
+            "value": "Drew Price, Mobile Engineer",
+            "line": 0,
+            "source": "rules"
+          }
+        ],
+        "email": [
+          {
+            "value": "drew+ios@example.net",
+            "line": 1,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [],
+        "links": [],
+        "skills": [
+          {
+            "value": "Swift",
+            "line": 2,
+            "source": "rules"
+          },
+          {
+            "value": "UIKit",
+            "line": 2,
+            "source": "rules"
+          },
+          {
+            "value": "Xcode",
+            "line": 2,
+            "source": "rules"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": [
+          {
+            "value": "Transit app",
+            "line": 3,
+            "source": "rules"
+          }
+        ]
+      },
+      "tp": 4,
+      "fp": 1,
+      "fn": 3,
+      "seconds": 0.0
+    },
+    {
+      "sample": 12,
+      "mode": "simple",
+      "warnings": [],
+      "text": "Drew Price, Mobile Engineer\nYork / drew+ios@example.net\nTechnical skills: Swift; UIKit; Xcode\nProjects: Transit app",
+      "gold": {
+        "name": [
+          "Drew Price"
+        ],
+        "role": [
+          "Mobile Engineer"
+        ],
+        "location": [
+          "York"
+        ],
+        "email": [
+          "drew+ios@example.net"
+        ],
+        "skills": [
+          "Swift",
+          "UIKit",
+          "Xcode"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Drew Price",
+            "line": 0,
+            "source": "simple"
+          }
+        ],
+        "role": [
+          {
+            "value": "Mobile Engineer",
+            "line": 0,
+            "source": "simple"
+          }
+        ],
+        "email": [
+          {
+            "value": "drew+ios@example.net",
+            "line": 1,
+            "source": "simple"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "York",
+            "line": 1,
+            "source": "simple"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "Swift",
+            "line": 2,
+            "source": "simple"
+          },
+          {
+            "value": "UIKit",
+            "line": 2,
+            "source": "simple"
+          },
+          {
+            "value": "Xcode",
+            "line": 2,
+            "source": "simple"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": [
+          {
+            "value": "Transit app",
+            "line": 3,
+            "source": "simple"
+          }
+        ]
+      },
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "seconds": 1.203
+    },
+    {
+      "sample": 12,
+      "mode": "llm",
+      "warnings": [],
+      "text": "Drew Price, Mobile Engineer\nYork / drew+ios@example.net\nTechnical skills: Swift; UIKit; Xcode\nProjects: Transit app",
+      "gold": {
+        "name": [
+          "Drew Price"
+        ],
+        "role": [
+          "Mobile Engineer"
+        ],
+        "location": [
+          "York"
+        ],
+        "email": [
+          "drew+ios@example.net"
+        ],
+        "skills": [
+          "Swift",
+          "UIKit",
+          "Xcode"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Drew Price",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "Mobile Engineer",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "email": [
+          {
+            "value": "drew+ios@example.net",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "York",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "Swift",
+            "line": 2,
+            "source": "llm"
+          },
+          {
+            "value": "UIKit",
+            "line": 2,
+            "source": "llm"
+          },
+          {
+            "value": "Xcode",
+            "line": 2,
+            "source": "llm"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "seconds": 1.375
+    },
+    {
+      "sample": 13,
+      "mode": "rules",
+      "warnings": [],
+      "text": "Валерія Лунь\nМаркетолог\nПрацюю дистанційно. Зв’язок: vl@example.net\nАналітика кампаній за допомогою GA4 та Looker Studio.",
+      "gold": {
+        "name": [
+          "Валерія Лунь"
+        ],
+        "role": [
+          "Маркетолог"
+        ],
+        "location": [],
+        "email": [
+          "vl@example.net"
+        ],
+        "skills": [
+          "GA4",
+          "Looker Studio"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Валерія Лунь",
+            "line": 0,
+            "source": "rules"
+          }
+        ],
+        "role": [
+          {
+            "value": "Аналітика кампаній за допомогою GA4 та Looker Studio.",
+            "line": 3,
+            "source": "rules"
+          }
+        ],
+        "email": [
+          {
+            "value": "vl@example.net",
+            "line": 2,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 2,
+      "fp": 1,
+      "fn": 3,
+      "seconds": 0.0
+    },
+    {
+      "sample": 13,
+      "mode": "simple",
+      "warnings": [],
+      "text": "Валерія Лунь\nМаркетолог\nПрацюю дистанційно. Зв’язок: vl@example.net\nАналітика кампаній за допомогою GA4 та Looker Studio.",
+      "gold": {
+        "name": [
+          "Валерія Лунь"
+        ],
+        "role": [
+          "Маркетолог"
+        ],
+        "location": [],
+        "email": [
+          "vl@example.net"
+        ],
+        "skills": [
+          "GA4",
+          "Looker Studio"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Валерія Лунь",
+            "line": 0,
+            "source": "simple"
+          }
+        ],
+        "role": [
+          {
+            "value": "Маркетолог",
+            "line": 1,
+            "source": "simple"
+          }
+        ],
+        "email": [
+          {
+            "value": "vl@example.net",
+            "line": 2,
+            "source": "simple"
+          }
+        ],
+        "phone": [],
+        "location": [],
+        "links": [],
+        "skills": [
+          {
+            "value": "Аналітика кампаній",
+            "line": 3,
+            "source": "simple"
+          },
+          {
+            "value": "GA4",
+            "line": 3,
+            "source": "simple"
+          },
+          {
+            "value": "Looker Studio",
+            "line": 3,
+            "source": "simple"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 5,
+      "fp": 1,
+      "fn": 0,
+      "seconds": 1.172
+    },
+    {
+      "sample": 13,
+      "mode": "llm",
+      "warnings": [],
+      "text": "Валерія Лунь\nМаркетолог\nПрацюю дистанційно. Зв’язок: vl@example.net\nАналітика кампаній за допомогою GA4 та Looker Studio.",
+      "gold": {
+        "name": [
+          "Валерія Лунь"
+        ],
+        "role": [
+          "Маркетолог"
+        ],
+        "location": [],
+        "email": [
+          "vl@example.net"
+        ],
+        "skills": [
+          "GA4",
+          "Looker Studio"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Валерія Лунь",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "Маркетолог",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "email": [
+          {
+            "value": "vl@example.net",
+            "line": 2,
+            "source": "llm"
+          }
+        ],
+        "phone": [],
+        "location": [],
+        "links": [],
+        "skills": [
+          {
+            "value": "Аналітика кампаній за допомогою GA4 та Looker Studio",
+            "line": 3,
+            "source": "llm"
+          }
+        ],
+        "languages": [],
+        "experience": [
+          {
+            "value": "Маркетолог",
+            "line": 1,
+            "source": "llm"
+          },
+          {
+            "value": "Працюю дистанційно",
+            "line": 2,
+            "source": "llm"
+          }
+        ],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 3,
+      "fp": 1,
+      "fn": 2,
+      "seconds": 1.625
+    },
+    {
+      "sample": 13,
+      "mode": "hybrid",
+      "warnings": [],
+      "text": "Валерія Лунь\nМаркетолог\nПрацюю дистанційно. Зв’язок: vl@example.net\nАналітика кампаній за допомогою GA4 та Looker Studio.",
+      "gold": {
+        "name": [
+          "Валерія Лунь"
+        ],
+        "role": [
+          "Маркетолог"
+        ],
+        "location": [],
+        "email": [
+          "vl@example.net"
+        ],
+        "skills": [
+          "GA4",
+          "Looker Studio"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Валерія Лунь",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "Маркетолог",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "email": [
+          {
+            "value": "vl@example.net",
+            "line": 2,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [],
+        "links": [],
+        "skills": [
+          {
+            "value": "Аналітика кампаній за допомогою GA4 та Looker Studio",
+            "line": 3,
+            "source": "llm"
+          }
+        ],
+        "languages": [],
+        "experience": [
+          {
+            "value": "Маркетолог",
+            "line": 1,
+            "source": "llm"
+          },
+          {
+            "value": "Працюю дистанційно",
+            "line": 2,
+            "source": "llm"
+          }
+        ],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 3,
+      "fp": 1,
+      "fn": 2,
+      "seconds": 1.594
+    },
+    {
+      "sample": 14,
+      "mode": "simple",
+      "warnings": [],
+      "text": "Name: Uma Brooks\nLocation: Denver, USA\nRole: Librarian\nContact: ub@example.net\nSkills\n- Koha\n- MARC\nLanguages: English",
+      "gold": {
+        "name": [
+          "Uma Brooks"
+        ],
+        "role": [
+          "Librarian"
+        ],
+        "location": [
+          "Denver"
+        ],
+        "email": [
+          "ub@example.net"
+        ],
+        "skills": [
+          "Koha",
+          "MARC"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Uma Brooks",
+            "line": 0,
+            "source": "simple"
+          }
+        ],
+        "role": [
+          {
+            "value": "Librarian",
+            "line": 2,
+            "source": "simple"
+          }
+        ],
+        "email": [
+          {
+            "value": "ub@example.net",
+            "line": 3,
+            "source": "simple"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Denver",
+            "line": 1,
+            "source": "simple",
+            "raw": "Denver, USA"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "Koha",
+            "line": 5,
+            "source": "simple"
+          },
+          {
+            "value": "MARC",
+            "line": 6,
+            "source": "simple"
+          }
+        ],
+        "languages": [
+          {
+            "value": "English",
+            "line": 7,
+            "source": "simple"
+          }
+        ],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "seconds": 0.64
+    },
+    {
+      "sample": 14,
+      "mode": "llm",
+      "warnings": [],
+      "text": "Name: Uma Brooks\nLocation: Denver, USA\nRole: Librarian\nContact: ub@example.net\nSkills\n- Koha\n- MARC\nLanguages: English",
+      "gold": {
+        "name": [
+          "Uma Brooks"
+        ],
+        "role": [
+          "Librarian"
+        ],
+        "location": [
+          "Denver"
+        ],
+        "email": [
+          "ub@example.net"
+        ],
+        "skills": [
+          "Koha",
+          "MARC"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Uma Brooks",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "Librarian",
+            "line": 2,
+            "source": "llm"
+          }
+        ],
+        "email": [
+          {
+            "value": "ub@example.net",
+            "line": 3,
+            "source": "llm"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Denver",
+            "line": 1,
+            "source": "llm",
+            "raw": "Denver, USA"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "Koha",
+            "line": 5,
+            "source": "llm"
+          },
+          {
+            "value": "MARC",
+            "line": 6,
+            "source": "llm"
+          }
+        ],
+        "languages": [
+          {
+            "value": "English",
+            "line": 7,
+            "source": "llm"
+          }
+        ],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "seconds": 1.282
+    },
+    {
+      "sample": 14,
+      "mode": "hybrid",
+      "warnings": [],
+      "text": "Name: Uma Brooks\nLocation: Denver, USA\nRole: Librarian\nContact: ub@example.net\nSkills\n- Koha\n- MARC\nLanguages: English",
+      "gold": {
+        "name": [
+          "Uma Brooks"
+        ],
+        "role": [
+          "Librarian"
+        ],
+        "location": [
+          "Denver"
+        ],
+        "email": [
+          "ub@example.net"
+        ],
+        "skills": [
+          "Koha",
+          "MARC"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Uma Brooks",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "Librarian",
+            "line": 2,
+            "source": "llm"
+          }
+        ],
+        "email": [
+          {
+            "value": "ub@example.net",
+            "line": 3,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Denver",
+            "line": 1,
+            "source": "rules",
+            "raw": "Denver, USA"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "Koha",
+            "line": 5,
+            "source": "rules",
+            "raw": "- Koha"
+          },
+          {
+            "value": "MARC",
+            "line": 6,
+            "source": "rules",
+            "raw": "- MARC"
+          }
+        ],
+        "languages": [
+          {
+            "value": "English",
+            "line": 7,
+            "source": "rules"
+          }
+        ],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "seconds": 1.297
+    },
+    {
+      "sample": 14,
+      "mode": "rules",
+      "warnings": [],
+      "text": "Name: Uma Brooks\nLocation: Denver, USA\nRole: Librarian\nContact: ub@example.net\nSkills\n- Koha\n- MARC\nLanguages: English",
+      "gold": {
+        "name": [
+          "Uma Brooks"
+        ],
+        "role": [
+          "Librarian"
+        ],
+        "location": [
+          "Denver"
+        ],
+        "email": [
+          "ub@example.net"
+        ],
+        "skills": [
+          "Koha",
+          "MARC"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Uma Brooks",
+            "line": 0,
+            "source": "rules"
+          }
+        ],
+        "role": [
+          {
+            "value": "Librarian",
+            "line": 2,
+            "source": "rules"
+          }
+        ],
+        "email": [
+          {
+            "value": "ub@example.net",
+            "line": 3,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Denver",
+            "line": 1,
+            "source": "rules",
+            "raw": "Denver, USA"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "Koha",
+            "line": 5,
+            "source": "rules",
+            "raw": "- Koha"
+          },
+          {
+            "value": "MARC",
+            "line": 6,
+            "source": "rules",
+            "raw": "- MARC"
+          }
+        ],
+        "languages": [
+          {
+            "value": "English",
+            "line": 7,
+            "source": "rules"
+          }
+        ],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "seconds": 0.0
+    },
+    {
+      "sample": 15,
+      "mode": "llm",
+      "warnings": [],
+      "text": "Євген Орлик\nЗвукорежисер у театрі\nМісто: Вінниця, Україна\nЗв’язок — eo@example.net\nОсвіта\nМистецтвознавство, 2021",
+      "gold": {
+        "name": [
+          "Євген Орлик"
+        ],
+        "role": [
+          "Звукорежисер"
+        ],
+        "location": [
+          "Вінниця"
+        ],
+        "email": [
+          "eo@example.net"
+        ],
+        "skills": []
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Євген Орлик",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "звукорежисер у театрі",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "email": [
+          {
+            "value": "eo@example.net",
+            "line": 3,
+            "source": "llm"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Вінниця",
+            "line": 2,
+            "source": "llm",
+            "raw": "Вінниця, Україна"
+          }
+        ],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [],
+        "education": [
+          {
+            "value": "Мистецтвознавство, 2021",
+            "line": 5,
+            "source": "llm"
+          }
+        ],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 3,
+      "fp": 1,
+      "fn": 1,
+      "seconds": 2.125
+    },
+    {
+      "sample": 15,
+      "mode": "hybrid",
+      "warnings": [],
+      "text": "Євген Орлик\nЗвукорежисер у театрі\nМісто: Вінниця, Україна\nЗв’язок — eo@example.net\nОсвіта\nМистецтвознавство, 2021",
+      "gold": {
+        "name": [
+          "Євген Орлик"
+        ],
+        "role": [
+          "Звукорежисер"
+        ],
+        "location": [
+          "Вінниця"
+        ],
+        "email": [
+          "eo@example.net"
+        ],
+        "skills": []
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Євген Орлик",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "звукорежисер у театрі",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "email": [
+          {
+            "value": "eo@example.net",
+            "line": 3,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Вінниця",
+            "line": 2,
+            "source": "rules",
+            "raw": "Вінниця, Україна"
+          }
+        ],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [],
+        "education": [
+          {
+            "value": "Мистецтвознавство, 2021",
+            "line": 5,
+            "source": "rules"
+          }
+        ],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 3,
+      "fp": 1,
+      "fn": 1,
+      "seconds": 2.125
+    },
+    {
+      "sample": 15,
+      "mode": "rules",
+      "warnings": [],
+      "text": "Євген Орлик\nЗвукорежисер у театрі\nМісто: Вінниця, Україна\nЗв’язок — eo@example.net\nОсвіта\nМистецтвознавство, 2021",
+      "gold": {
+        "name": [
+          "Євген Орлик"
+        ],
+        "role": [
+          "Звукорежисер"
+        ],
+        "location": [
+          "Вінниця"
+        ],
+        "email": [
+          "eo@example.net"
+        ],
+        "skills": []
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Євген Орлик",
+            "line": 0,
+            "source": "rules"
+          }
+        ],
+        "role": [],
+        "email": [
+          {
+            "value": "eo@example.net",
+            "line": 3,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Вінниця",
+            "line": 2,
+            "source": "rules",
+            "raw": "Вінниця, Україна"
+          }
+        ],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [],
+        "education": [
+          {
+            "value": "Мистецтвознавство, 2021",
+            "line": 5,
+            "source": "rules"
+          }
+        ],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 3,
+      "fp": 0,
+      "fn": 1,
+      "seconds": 0.0
+    },
+    {
+      "sample": 15,
+      "mode": "simple",
+      "warnings": [],
+      "text": "Євген Орлик\nЗвукорежисер у театрі\nМісто: Вінниця, Україна\nЗв’язок — eo@example.net\nОсвіта\nМистецтвознавство, 2021",
+      "gold": {
+        "name": [
+          "Євген Орлик"
+        ],
+        "role": [
+          "Звукорежисер"
+        ],
+        "location": [
+          "Вінниця"
+        ],
+        "email": [
+          "eo@example.net"
+        ],
+        "skills": []
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Євген Орлик",
+            "line": 0,
+            "source": "simple"
+          }
+        ],
+        "role": [
+          {
+            "value": "Звукорежисер у театрі",
+            "line": 1,
+            "source": "simple"
+          }
+        ],
+        "email": [
+          {
+            "value": "eo@example.net",
+            "line": 3,
+            "source": "simple"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Вінниця",
+            "line": 2,
+            "source": "simple",
+            "raw": "Вінниця, Україна"
+          }
+        ],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 3,
+      "fp": 1,
+      "fn": 1,
+      "seconds": 1.688
+    },
+    {
+      "sample": 16,
+      "mode": "hybrid",
+      "warnings": [],
+      "text": "Research Assistant — Evan Scott\nBelfast, UK\nEmail evan@example.net\nStatistics software: Stata and SPSS.",
+      "gold": {
+        "name": [
+          "Evan Scott"
+        ],
+        "role": [
+          "Research Assistant"
+        ],
+        "location": [
+          "Belfast"
+        ],
+        "email": [
+          "evan@example.net"
+        ],
+        "skills": [
+          "Stata",
+          "SPSS"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Evan Scott",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "Research Assistant",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "email": [
+          {
+            "value": "evan@example.net",
+            "line": 2,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Belfast",
+            "line": 1,
+            "source": "llm",
+            "raw": "Belfast, UK"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "Statistics software: Stata and SPSS",
+            "line": 3,
+            "source": "llm"
+          }
+        ],
+        "languages": [],
+        "experience": [
+          {
+            "value": "Belfast, UK",
+            "line": 1,
+            "source": "llm"
+          },
+          {
+            "value": "Email evan@example.net",
+            "line": 2,
+            "source": "llm"
+          }
+        ],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 4,
+      "fp": 1,
+      "fn": 2,
+      "seconds": 1.703
+    },
+    {
+      "sample": 16,
+      "mode": "rules",
+      "warnings": [],
+      "text": "Research Assistant — Evan Scott\nBelfast, UK\nEmail evan@example.net\nStatistics software: Stata and SPSS.",
+      "gold": {
+        "name": [
+          "Evan Scott"
+        ],
+        "role": [
+          "Research Assistant"
+        ],
+        "location": [
+          "Belfast"
+        ],
+        "email": [
+          "evan@example.net"
+        ],
+        "skills": [
+          "Stata",
+          "SPSS"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Research Assistant",
+            "line": 0,
+            "source": "rules"
+          }
+        ],
+        "role": [
+          {
+            "value": "Evan Scott",
+            "line": 0,
+            "source": "rules"
+          }
+        ],
+        "email": [
+          {
+            "value": "evan@example.net",
+            "line": 2,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 1,
+      "fp": 2,
+      "fn": 5,
+      "seconds": 0.0
+    },
+    {
+      "sample": 16,
+      "mode": "simple",
+      "warnings": [],
+      "text": "Research Assistant — Evan Scott\nBelfast, UK\nEmail evan@example.net\nStatistics software: Stata and SPSS.",
+      "gold": {
+        "name": [
+          "Evan Scott"
+        ],
+        "role": [
+          "Research Assistant"
+        ],
+        "location": [
+          "Belfast"
+        ],
+        "email": [
+          "evan@example.net"
+        ],
+        "skills": [
+          "Stata",
+          "SPSS"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Evan Scott",
+            "line": 0,
+            "source": "simple"
+          }
+        ],
+        "role": [
+          {
+            "value": "Research Assistant",
+            "line": 0,
+            "source": "simple"
+          }
+        ],
+        "email": [
+          {
+            "value": "evan@example.net",
+            "line": 2,
+            "source": "simple"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Belfast",
+            "line": 1,
+            "source": "simple",
+            "raw": "Belfast, UK"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "Statistics software: Stata and SPSS",
+            "line": 3,
+            "source": "simple"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 4,
+      "fp": 1,
+      "fn": 2,
+      "seconds": 1.156
+    },
+    {
+      "sample": 16,
+      "mode": "llm",
+      "warnings": [],
+      "text": "Research Assistant — Evan Scott\nBelfast, UK\nEmail evan@example.net\nStatistics software: Stata and SPSS.",
+      "gold": {
+        "name": [
+          "Evan Scott"
+        ],
+        "role": [
+          "Research Assistant"
+        ],
+        "location": [
+          "Belfast"
+        ],
+        "email": [
+          "evan@example.net"
+        ],
+        "skills": [
+          "Stata",
+          "SPSS"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Evan Scott",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "Research Assistant",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "email": [
+          {
+            "value": "evan@example.net",
+            "line": 2,
+            "source": "llm"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Belfast",
+            "line": 1,
+            "source": "llm",
+            "raw": "Belfast, UK"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "Statistics software: Stata and SPSS",
+            "line": 3,
+            "source": "llm"
+          }
+        ],
+        "languages": [],
+        "experience": [
+          {
+            "value": "Belfast, UK",
+            "line": 1,
+            "source": "llm"
+          },
+          {
+            "value": "Email evan@example.net",
+            "line": 2,
+            "source": "llm"
+          }
+        ],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 4,
+      "fp": 1,
+      "fn": 2,
+      "seconds": 1.672
+    },
+    {
+      "sample": 17,
+      "mode": "rules",
+      "warnings": [],
+      "text": "Леся Горова / Тернопіль\nБажана посада: Фінансист\nlg@example.net\nНавички\nPower BI • Excel\nСертифікати\nОблік для малого бізнесу",
+      "gold": {
+        "name": [
+          "Леся Горова"
+        ],
+        "role": [
+          "Фінансист"
+        ],
+        "location": [
+          "Тернопіль"
+        ],
+        "email": [
+          "lg@example.net"
+        ],
+        "skills": [
+          "Power BI",
+          "Excel"
+        ]
+      },
+      "fields": {
+        "name": [],
+        "role": [],
+        "email": [
+          {
+            "value": "lg@example.net",
+            "line": 2,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [],
+        "links": [],
+        "skills": [
+          {
+            "value": "Power BI",
+            "line": 4,
+            "source": "rules"
+          },
+          {
+            "value": "Excel",
+            "line": 4,
+            "source": "rules"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [
+          {
+            "value": "Облік для малого бізнесу",
+            "line": 6,
+            "source": "rules"
+          }
+        ],
+        "projects": []
+      },
+      "tp": 3,
+      "fp": 0,
+      "fn": 3,
+      "seconds": 0.0
+    },
+    {
+      "sample": 17,
+      "mode": "simple",
+      "warnings": [],
+      "text": "Леся Горова / Тернопіль\nБажана посада: Фінансист\nlg@example.net\nНавички\nPower BI • Excel\nСертифікати\nОблік для малого бізнесу",
+      "gold": {
+        "name": [
+          "Леся Горова"
+        ],
+        "role": [
+          "Фінансист"
+        ],
+        "location": [
+          "Тернопіль"
+        ],
+        "email": [
+          "lg@example.net"
+        ],
+        "skills": [
+          "Power BI",
+          "Excel"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Леся Горова",
+            "line": 0,
+            "source": "simple"
+          }
+        ],
+        "role": [],
+        "email": [
+          {
+            "value": "lg@example.net",
+            "line": 2,
+            "source": "simple"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Тернопіль",
+            "line": 0,
+            "source": "simple"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "Power BI",
+            "line": 4,
+            "source": "simple"
+          },
+          {
+            "value": "Excel",
+            "line": 4,
+            "source": "simple"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [
+          {
+            "value": "Облік для малого бізнесу",
+            "line": 6,
+            "source": "simple"
+          }
+        ],
+        "projects": []
+      },
+      "tp": 5,
+      "fp": 0,
+      "fn": 1,
+      "seconds": 1.578
+    },
+    {
+      "sample": 17,
+      "mode": "llm",
+      "warnings": [],
+      "text": "Леся Горова / Тернопіль\nБажана посада: Фінансист\nlg@example.net\nНавички\nPower BI • Excel\nСертифікати\nОблік для малого бізнесу",
+      "gold": {
+        "name": [
+          "Леся Горова"
+        ],
+        "role": [
+          "Фінансист"
+        ],
+        "location": [
+          "Тернопіль"
+        ],
+        "email": [
+          "lg@example.net"
+        ],
+        "skills": [
+          "Power BI",
+          "Excel"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Леся Горова",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [],
+        "email": [
+          {
+            "value": "lg@example.net",
+            "line": 2,
+            "source": "llm"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Тернопіль",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "Power BI",
+            "line": 4,
+            "source": "llm"
+          },
+          {
+            "value": "Excel",
+            "line": 4,
+            "source": "llm"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [
+          {
+            "value": "Облік для малого бізнесу",
+            "line": 6,
+            "source": "llm"
+          }
+        ],
+        "projects": []
+      },
+      "tp": 5,
+      "fp": 0,
+      "fn": 1,
+      "seconds": 1.813
+    },
+    {
+      "sample": 17,
+      "mode": "hybrid",
+      "warnings": [],
+      "text": "Леся Горова / Тернопіль\nБажана посада: Фінансист\nlg@example.net\nНавички\nPower BI • Excel\nСертифікати\nОблік для малого бізнесу",
+      "gold": {
+        "name": [
+          "Леся Горова"
+        ],
+        "role": [
+          "Фінансист"
+        ],
+        "location": [
+          "Тернопіль"
+        ],
+        "email": [
+          "lg@example.net"
+        ],
+        "skills": [
+          "Power BI",
+          "Excel"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Леся Горова",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [],
+        "email": [
+          {
+            "value": "lg@example.net",
+            "line": 2,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Тернопіль",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "Power BI",
+            "line": 4,
+            "source": "rules"
+          },
+          {
+            "value": "Excel",
+            "line": 4,
+            "source": "rules"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [
+          {
+            "value": "Облік для малого бізнесу",
+            "line": 6,
+            "source": "rules"
+          }
+        ],
+        "projects": []
+      },
+      "tp": 5,
+      "fp": 0,
+      "fn": 1,
+      "seconds": 1.812
+    },
+    {
+      "sample": 18,
+      "mode": "simple",
+      "warnings": [
+        "Ollama / qwen2.5:1.5b (1/1)"
+      ],
+      "text": "Jo Lewis\nSeattle, USA\njl@example.net\nStudent portfolio\nSkills: Kotlin, Gradle\nEducation: Software systems",
+      "gold": {
+        "name": [
+          "Jo Lewis"
+        ],
+        "role": [],
+        "location": [
+          "Seattle"
+        ],
+        "email": [
+          "jl@example.net"
+        ],
+        "skills": [
+          "Kotlin",
+          "Gradle"
+        ]
+      },
+      "fields": {
+        "name": [],
+        "role": [],
+        "location": [],
+        "email": [],
+        "skills": []
+      },
+      "tp": 0,
+      "fp": 0,
+      "fn": 5,
+      "seconds": 0.813
+    },
+    {
+      "sample": 18,
+      "mode": "llm",
+      "warnings": [],
+      "text": "Jo Lewis\nSeattle, USA\njl@example.net\nStudent portfolio\nSkills: Kotlin, Gradle\nEducation: Software systems",
+      "gold": {
+        "name": [
+          "Jo Lewis"
+        ],
+        "role": [],
+        "location": [
+          "Seattle"
+        ],
+        "email": [
+          "jl@example.net"
+        ],
+        "skills": [
+          "Kotlin",
+          "Gradle"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Jo Lewis",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [],
+        "email": [
+          {
+            "value": "jl@example.net",
+            "line": 2,
+            "source": "llm"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Seattle",
+            "line": 1,
+            "source": "llm",
+            "raw": "Seattle, USA"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "Kotlin",
+            "line": 4,
+            "source": "llm"
+          },
+          {
+            "value": "Gradle",
+            "line": 4,
+            "source": "llm"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [
+          {
+            "value": "Software systems",
+            "line": 5,
+            "source": "llm"
+          }
+        ],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "seconds": 1.312
+    },
+    {
+      "sample": 18,
+      "mode": "hybrid",
+      "warnings": [],
+      "text": "Jo Lewis\nSeattle, USA\njl@example.net\nStudent portfolio\nSkills: Kotlin, Gradle\nEducation: Software systems",
+      "gold": {
+        "name": [
+          "Jo Lewis"
+        ],
+        "role": [],
+        "location": [
+          "Seattle"
+        ],
+        "email": [
+          "jl@example.net"
+        ],
+        "skills": [
+          "Kotlin",
+          "Gradle"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Jo Lewis",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [],
+        "email": [
+          {
+            "value": "jl@example.net",
+            "line": 2,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Seattle",
+            "line": 1,
+            "source": "llm",
+            "raw": "Seattle, USA"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "Kotlin",
+            "line": 4,
+            "source": "rules"
+          },
+          {
+            "value": "Gradle",
+            "line": 4,
+            "source": "rules"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [
+          {
+            "value": "Software systems",
+            "line": 5,
+            "source": "rules"
+          }
+        ],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "seconds": 1.328
+    },
+    {
+      "sample": 18,
+      "mode": "rules",
+      "warnings": [],
+      "text": "Jo Lewis\nSeattle, USA\njl@example.net\nStudent portfolio\nSkills: Kotlin, Gradle\nEducation: Software systems",
+      "gold": {
+        "name": [
+          "Jo Lewis"
+        ],
+        "role": [],
+        "location": [
+          "Seattle"
+        ],
+        "email": [
+          "jl@example.net"
+        ],
+        "skills": [
+          "Kotlin",
+          "Gradle"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Jo Lewis",
+            "line": 0,
+            "source": "rules"
+          }
+        ],
+        "role": [],
+        "email": [
+          {
+            "value": "jl@example.net",
+            "line": 2,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [],
+        "links": [],
+        "skills": [
+          {
+            "value": "Kotlin",
+            "line": 4,
+            "source": "rules"
+          },
+          {
+            "value": "Gradle",
+            "line": 4,
+            "source": "rules"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [
+          {
+            "value": "Software systems",
+            "line": 5,
+            "source": "rules"
+          }
+        ],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 4,
+      "fp": 0,
+      "fn": 1,
+      "seconds": 0.0
+    },
+    {
+      "sample": 19,
+      "mode": "llm",
+      "warnings": [],
+      "text": "Павло Мазур\nКонтакти: pm@example.net / Херсон\nПрацюю на посаді Агроном з 2020 року.\nВикористовую AgroOffice і QGIS.",
+      "gold": {
+        "name": [
+          "Павло Мазур"
+        ],
+        "role": [
+          "Агроном"
+        ],
+        "location": [
+          "Херсон"
+        ],
+        "email": [
+          "pm@example.net"
+        ],
+        "skills": [
+          "AgroOffice",
+          "QGIS"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Павло Мазур",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "Агроном",
+            "line": 2,
+            "source": "llm"
+          }
+        ],
+        "email": [
+          {
+            "value": "pm@example.net",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Херсон",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [
+          {
+            "value": "AgroOffice",
+            "line": 3,
+            "source": "llm"
+          },
+          {
+            "value": "QGIS",
+            "line": 3,
+            "source": "llm"
+          }
+        ],
+        "projects": []
+      },
+      "tp": 4,
+      "fp": 0,
+      "fn": 2,
+      "seconds": 1.828
+    },
+    {
+      "sample": 19,
+      "mode": "hybrid",
+      "warnings": [],
+      "text": "Павло Мазур\nКонтакти: pm@example.net / Херсон\nПрацюю на посаді Агроном з 2020 року.\nВикористовую AgroOffice і QGIS.",
+      "gold": {
+        "name": [
+          "Павло Мазур"
+        ],
+        "role": [
+          "Агроном"
+        ],
+        "location": [
+          "Херсон"
+        ],
+        "email": [
+          "pm@example.net"
+        ],
+        "skills": [
+          "AgroOffice",
+          "QGIS"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Павло Мазур",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "Агроном",
+            "line": 2,
+            "source": "llm"
+          }
+        ],
+        "email": [
+          {
+            "value": "pm@example.net",
+            "line": 1,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Херсон",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [
+          {
+            "value": "AgroOffice",
+            "line": 3,
+            "source": "llm"
+          },
+          {
+            "value": "QGIS",
+            "line": 3,
+            "source": "llm"
+          }
+        ],
+        "projects": []
+      },
+      "tp": 4,
+      "fp": 0,
+      "fn": 2,
+      "seconds": 1.797
+    },
+    {
+      "sample": 19,
+      "mode": "rules",
+      "warnings": [],
+      "text": "Павло Мазур\nКонтакти: pm@example.net / Херсон\nПрацюю на посаді Агроном з 2020 року.\nВикористовую AgroOffice і QGIS.",
+      "gold": {
+        "name": [
+          "Павло Мазур"
+        ],
+        "role": [
+          "Агроном"
+        ],
+        "location": [
+          "Херсон"
+        ],
+        "email": [
+          "pm@example.net"
+        ],
+        "skills": [
+          "AgroOffice",
+          "QGIS"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Павло Мазур",
+            "line": 0,
+            "source": "rules"
+          }
+        ],
+        "role": [],
+        "email": [
+          {
+            "value": "pm@example.net",
+            "line": 1,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 2,
+      "fp": 0,
+      "fn": 4,
+      "seconds": 0.0
+    },
+    {
+      "sample": 19,
+      "mode": "simple",
+      "warnings": [],
+      "text": "Павло Мазур\nКонтакти: pm@example.net / Херсон\nПрацюю на посаді Агроном з 2020 року.\nВикористовую AgroOffice і QGIS.",
+      "gold": {
+        "name": [
+          "Павло Мазур"
+        ],
+        "role": [
+          "Агроном"
+        ],
+        "location": [
+          "Херсон"
+        ],
+        "email": [
+          "pm@example.net"
+        ],
+        "skills": [
+          "AgroOffice",
+          "QGIS"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Павло Мазур",
+            "line": 0,
+            "source": "simple"
+          }
+        ],
+        "role": [
+          {
+            "value": "Агроном",
+            "line": 2,
+            "source": "simple"
+          }
+        ],
+        "email": [
+          {
+            "value": "pm@example.net",
+            "line": 1,
+            "source": "simple"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Херсон",
+            "line": 1,
+            "source": "simple"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "AgroOffice",
+            "line": 3,
+            "source": "simple"
+          },
+          {
+            "value": "QGIS",
+            "line": 3,
+            "source": "simple"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "seconds": 1.297
+    },
+    {
+      "sample": 20,
+      "mode": "hybrid",
+      "warnings": [],
+      "text": "Asha Jones • Cost Planner • Cardiff\nasha@example.net\nSkills & tools\nExcel / CostX\nPrevious position: Assistant",
+      "gold": {
+        "name": [
+          "Asha Jones"
+        ],
+        "role": [
+          "Cost Planner"
+        ],
+        "location": [
+          "Cardiff"
+        ],
+        "email": [
+          "asha@example.net"
+        ],
+        "skills": [
+          "Excel",
+          "CostX"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Asha Jones",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "Cost Planner",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "email": [
+          {
+            "value": "asha@example.net",
+            "line": 1,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Cardiff",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "Excel / CostX",
+            "line": 3,
+            "source": "llm"
+          }
+        ],
+        "languages": [],
+        "experience": [
+          {
+            "value": "Previous position: Assistant",
+            "line": 4,
+            "source": "llm"
+          }
+        ],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 4,
+      "fp": 1,
+      "fn": 2,
+      "seconds": 1.453
+    },
+    {
+      "sample": 20,
+      "mode": "rules",
+      "warnings": [],
+      "text": "Asha Jones • Cost Planner • Cardiff\nasha@example.net\nSkills & tools\nExcel / CostX\nPrevious position: Assistant",
+      "gold": {
+        "name": [
+          "Asha Jones"
+        ],
+        "role": [
+          "Cost Planner"
+        ],
+        "location": [
+          "Cardiff"
+        ],
+        "email": [
+          "asha@example.net"
+        ],
+        "skills": [
+          "Excel",
+          "CostX"
+        ]
+      },
+      "fields": {
+        "name": [],
+        "role": [],
+        "email": [
+          {
+            "value": "asha@example.net",
+            "line": 1,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 1,
+      "fp": 0,
+      "fn": 5,
+      "seconds": 0.0
+    },
+    {
+      "sample": 20,
+      "mode": "simple",
+      "warnings": [],
+      "text": "Asha Jones • Cost Planner • Cardiff\nasha@example.net\nSkills & tools\nExcel / CostX\nPrevious position: Assistant",
+      "gold": {
+        "name": [
+          "Asha Jones"
+        ],
+        "role": [
+          "Cost Planner"
+        ],
+        "location": [
+          "Cardiff"
+        ],
+        "email": [
+          "asha@example.net"
+        ],
+        "skills": [
+          "Excel",
+          "CostX"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Asha Jones",
+            "line": 0,
+            "source": "simple"
+          }
+        ],
+        "role": [
+          {
+            "value": "Cost Planner",
+            "line": 0,
+            "source": "simple"
+          }
+        ],
+        "email": [
+          {
+            "value": "asha@example.net",
+            "line": 1,
+            "source": "simple"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Cardiff",
+            "line": 0,
+            "source": "simple"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "Excel",
+            "line": 3,
+            "source": "simple"
+          },
+          {
+            "value": "CostX",
+            "line": 3,
+            "source": "simple"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "seconds": 0.906
+    },
+    {
+      "sample": 20,
+      "mode": "llm",
+      "warnings": [],
+      "text": "Asha Jones • Cost Planner • Cardiff\nasha@example.net\nSkills & tools\nExcel / CostX\nPrevious position: Assistant",
+      "gold": {
+        "name": [
+          "Asha Jones"
+        ],
+        "role": [
+          "Cost Planner"
+        ],
+        "location": [
+          "Cardiff"
+        ],
+        "email": [
+          "asha@example.net"
+        ],
+        "skills": [
+          "Excel",
+          "CostX"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Asha Jones",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "Cost Planner",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "email": [
+          {
+            "value": "asha@example.net",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Cardiff",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "Excel / CostX",
+            "line": 3,
+            "source": "llm"
+          }
+        ],
+        "languages": [],
+        "experience": [
+          {
+            "value": "Previous position: Assistant",
+            "line": 4,
+            "source": "llm"
+          }
+        ],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 4,
+      "fp": 1,
+      "fn": 2,
+      "seconds": 1.438
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+.venv/
+.ocr/*
+__pycache__/
+*.sqlite3*
+*.log
+.env
+
+!.ocr/eng.traineddata
+!.ocr/ukr.traineddata
+.env.*
+~$*
+*.pyc

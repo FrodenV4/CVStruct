@@ -1,0 +1,21 @@
+Alex Taylor
+Data Analyst
+Location: Toronto
+alex@example.org
++1 202 555 0136
+
+Skills
+SQL, Tableau, Excel, Python
+
+Experience
+2022–2025 | Data Analyst | Example Retail
+Built dashboards for quarterly sales reports.
+
+Education
+2018–2022 | BSc Statistics | Example University
+
+Languages
+English, French
+
+Certificates
+Data Visualization Fundamentals

@@ -1,0 +1,407 @@
+[
+  {
+    "text": "Данило Ярема / Інженер звуку\nРівне • dy@example.net\nЗапис подкастів у студії з 2021 року.\nІнструменти: Reaper та Audacity.",
+    "gold": {
+      "name": [
+        "Данило Ярема"
+      ],
+      "role": [
+        "Інженер звуку"
+      ],
+      "location": [
+        "Рівне"
+      ],
+      "email": [
+        "dy@example.net"
+      ],
+      "skills": [
+        "Reaper",
+        "Audacity"
+      ]
+    }
+  },
+  {
+    "text": "Copy Editor\nNina Cooper\nBased in Bath, UK\nnina@example.net\nDaily tools include WordPress and Notion.",
+    "gold": {
+      "name": [
+        "Nina Cooper"
+      ],
+      "role": [
+        "Copy Editor"
+      ],
+      "location": [
+        "Bath"
+      ],
+      "email": [
+        "nina@example.net"
+      ],
+      "skills": [
+        "WordPress",
+        "Notion"
+      ]
+    }
+  },
+  {
+    "text": "Логіст — Марта Литвин\nКонтакти\nм. Кременчук\n+1 202 555 0144\nКлючові навички: SAP; Excel\nДосвід роботи\n2020–2024 | Логіст | Приклад",
+    "gold": {
+      "name": [
+        "Марта Литвин"
+      ],
+      "role": [
+        "Логіст"
+      ],
+      "location": [
+        "Кременчук"
+      ],
+      "email": [],
+      "skills": [
+        "SAP",
+        "Excel"
+      ]
+    }
+  },
+  {
+    "text": "Ray Patel\nField Technician\nLeeds, UK • ray.p@example.net\nCore competencies\nQGIS\nGPS\nEducation\nSurveying, 2019",
+    "gold": {
+      "name": [
+        "Ray Patel"
+      ],
+      "role": [
+        "Field Technician"
+      ],
+      "location": [
+        "Leeds"
+      ],
+      "email": [
+        "ray.p@example.net"
+      ],
+      "skills": [
+        "QGIS",
+        "GPS"
+      ]
+    }
+  },
+  {
+    "text": "Наталія Кравець\nПортфоліо / Фотограф\nПроживаю у місті Полтава.\nphoto@example.net\nРетушую знімки в Lightroom і Photoshop.",
+    "gold": {
+      "name": [
+        "Наталія Кравець"
+      ],
+      "role": [
+        "Фотограф"
+      ],
+      "location": [
+        "Полтава"
+      ],
+      "email": [
+        "photo@example.net"
+      ],
+      "skills": [
+        "Lightroom",
+        "Photoshop"
+      ]
+    }
+  },
+  {
+    "text": "Ben Frost / Sales Lead\nRemote only\nContact: ben@example.net\nCRM stack: HubSpot, Salesforce\nExperience: 7 years",
+    "gold": {
+      "name": [
+        "Ben Frost"
+      ],
+      "role": [
+        "Sales Lead"
+      ],
+      "location": [],
+      "email": [
+        "ben@example.net"
+      ],
+      "skills": [
+        "HubSpot",
+        "Salesforce"
+      ]
+    }
+  },
+  {
+    "text": "Остап Чумак (Черкаси)\nВідеомонтажер\nЕлектронна пошта: ostap@example.net\nНавички:\n• Premiere Pro\n• DaVinci Resolve\nМови: українська",
+    "gold": {
+      "name": [
+        "Остап Чумак"
+      ],
+      "role": [
+        "Відеомонтажер"
+      ],
+      "location": [
+        "Черкаси"
+      ],
+      "email": [
+        "ostap@example.net"
+      ],
+      "skills": [
+        "Premiere Pro",
+        "DaVinci Resolve"
+      ]
+    }
+  },
+  {
+    "text": "Full name: Skye Wang\nCurrent role: Ocean Scientist\nOffice: Perth\nsw@example.net\nI process survey data using MATLAB and R.",
+    "gold": {
+      "name": [
+        "Skye Wang"
+      ],
+      "role": [
+        "Ocean Scientist"
+      ],
+      "location": [
+        "Perth"
+      ],
+      "email": [
+        "sw@example.net"
+      ],
+      "skills": [
+        "MATLAB",
+        "R"
+      ]
+    }
+  },
+  {
+    "text": "ПІБ: Алла Лис\nМісто: м. Ужгород\nСпеціальність: Перекладач\nalla@example.net\nПрофесійні інструменти — Trados / memoQ",
+    "gold": {
+      "name": [
+        "Алла Лис"
+      ],
+      "role": [
+        "Перекладач"
+      ],
+      "location": [
+        "Ужгород"
+      ],
+      "email": [
+        "alla@example.net"
+      ],
+      "skills": [
+        "Trados",
+        "memoQ"
+      ]
+    }
+  },
+  {
+    "text": "Ali Green\nBaker based in Cork\nPhone +1 202 555 0139\nExperience\n2019–2024 | Baker | Town Bakery",
+    "gold": {
+      "name": [
+        "Ali Green"
+      ],
+      "role": [
+        "Baker"
+      ],
+      "location": [
+        "Cork"
+      ],
+      "email": [],
+      "skills": []
+    }
+  },
+  {
+    "text": "Кандидат: Іван Лісовий\nМеханік • Житомир\nivan@example.net\nТехнології: SolidWorks | AutoCAD\nОсвіта: машинобудування",
+    "gold": {
+      "name": [
+        "Іван Лісовий"
+      ],
+      "role": [
+        "Механік"
+      ],
+      "location": [
+        "Житомир"
+      ],
+      "email": [
+        "ivan@example.net"
+      ],
+      "skills": [
+        "SolidWorks",
+        "AutoCAD"
+      ]
+    }
+  },
+  {
+    "text": "Drew Price, Mobile Engineer\nYork / drew+ios@example.net\nTechnical skills: Swift; UIKit; Xcode\nProjects: Transit app",
+    "gold": {
+      "name": [
+        "Drew Price"
+      ],
+      "role": [
+        "Mobile Engineer"
+      ],
+      "location": [
+        "York"
+      ],
+      "email": [
+        "drew+ios@example.net"
+      ],
+      "skills": [
+        "Swift",
+        "UIKit",
+        "Xcode"
+      ]
+    }
+  },
+  {
+    "text": "Валерія Лунь\nМаркетолог\nПрацюю дистанційно. Зв’язок: vl@example.net\nАналітика кампаній за допомогою GA4 та Looker Studio.",
+    "gold": {
+      "name": [
+        "Валерія Лунь"
+      ],
+      "role": [
+        "Маркетолог"
+      ],
+      "location": [],
+      "email": [
+        "vl@example.net"
+      ],
+      "skills": [
+        "GA4",
+        "Looker Studio"
+      ]
+    }
+  },
+  {
+    "text": "Name: Uma Brooks\nLocation: Denver, USA\nRole: Librarian\nContact: ub@example.net\nSkills\n- Koha\n- MARC\nLanguages: English",
+    "gold": {
+      "name": [
+        "Uma Brooks"
+      ],
+      "role": [
+        "Librarian"
+      ],
+      "location": [
+        "Denver"
+      ],
+      "email": [
+        "ub@example.net"
+      ],
+      "skills": [
+        "Koha",
+        "MARC"
+      ]
+    }
+  },
+  {
+    "text": "Євген Орлик\nЗвукорежисер у театрі\nМісто: Вінниця, Україна\nЗв’язок — eo@example.net\nОсвіта\nМистецтвознавство, 2021",
+    "gold": {
+      "name": [
+        "Євген Орлик"
+      ],
+      "role": [
+        "Звукорежисер"
+      ],
+      "location": [
+        "Вінниця"
+      ],
+      "email": [
+        "eo@example.net"
+      ],
+      "skills": []
+    }
+  },
+  {
+    "text": "Research Assistant — Evan Scott\nBelfast, UK\nEmail evan@example.net\nStatistics software: Stata and SPSS.",
+    "gold": {
+      "name": [
+        "Evan Scott"
+      ],
+      "role": [
+        "Research Assistant"
+      ],
+      "location": [
+        "Belfast"
+      ],
+      "email": [
+        "evan@example.net"
+      ],
+      "skills": [
+        "Stata",
+        "SPSS"
+      ]
+    }
+  },
+  {
+    "text": "Леся Горова / Тернопіль\nБажана посада: Фінансист\nlg@example.net\nНавички\nPower BI • Excel\nСертифікати\nОблік для малого бізнесу",
+    "gold": {
+      "name": [
+        "Леся Горова"
+      ],
+      "role": [
+        "Фінансист"
+      ],
+      "location": [
+        "Тернопіль"
+      ],
+      "email": [
+        "lg@example.net"
+      ],
+      "skills": [
+        "Power BI",
+        "Excel"
+      ]
+    }
+  },
+  {
+    "text": "Jo Lewis\nSeattle, USA\njl@example.net\nStudent portfolio\nSkills: Kotlin, Gradle\nEducation: Software systems",
+    "gold": {
+      "name": [
+        "Jo Lewis"
+      ],
+      "role": [],
+      "location": [
+        "Seattle"
+      ],
+      "email": [
+        "jl@example.net"
+      ],
+      "skills": [
+        "Kotlin",
+        "Gradle"
+      ]
+    }
+  },
+  {
+    "text": "Павло Мазур\nКонтакти: pm@example.net / Херсон\nПрацюю на посаді Агроном з 2020 року.\nВикористовую AgroOffice і QGIS.",
+    "gold": {
+      "name": [
+        "Павло Мазур"
+      ],
+      "role": [
+        "Агроном"
+      ],
+      "location": [
+        "Херсон"
+      ],
+      "email": [
+        "pm@example.net"
+      ],
+      "skills": [
+        "AgroOffice",
+        "QGIS"
+      ]
+    }
+  },
+  {
+    "text": "Asha Jones • Cost Planner • Cardiff\nasha@example.net\nSkills & tools\nExcel / CostX\nPrevious position: Assistant",
+    "gold": {
+      "name": [
+        "Asha Jones"
+      ],
+      "role": [
+        "Cost Planner"
+      ],
+      "location": [
+        "Cardiff"
+      ],
+      "email": [
+        "asha@example.net"
+      ],
+      "skills": [
+        "Excel",
+        "CostX"
+      ]
+    }
+  }
+]

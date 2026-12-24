@@ -1,0 +1,1664 @@
+{
+  "count": 3,
+  "model": "qwen2.5:1.5b",
+  "summary": [
+    [
+      "rules",
+      27,
+      0,
+      0,
+      1.0,
+      1.0,
+      1.0,
+      0.005
+    ],
+    [
+      "simple",
+      20,
+      0,
+      7,
+      1.0,
+      0.741,
+      0.851,
+      3.167
+    ],
+    [
+      "llm",
+      21,
+      3,
+      6,
+      0.875,
+      0.778,
+      0.824,
+      3.323
+    ],
+    [
+      "hybrid",
+      27,
+      0,
+      0,
+      1.0,
+      1.0,
+      1.0,
+      3.042
+    ]
+  ],
+  "rows": [
+    {
+      "sample": 1,
+      "mode": "rules",
+      "warnings": [],
+      "text": "Тарас Мельник\nBackend Developer\nМісто: Дніпро\ntaras.m@example.org   |   +1 202 555 0114\nНавички\nPython, Django, PostgreSQL, Docker, Redis, Git\nДосвід роботи\n02.2023 – 11.2025 | Backend Developer | Northline Labs\nРозробив API для відстеження доставок у 14 містах.\nСкоротив час відповіді сервісу з 480 до 190 мс завдяки кешуванню.\n06.2021 – 01.2023 | Junior Developer | Orbit Parcel\nАвтоматизував звірку накладних і перевірку адрес.\nНаписав 86 інтеграційних тестів для модуля оплати.\nОсвіта\n2017–2021 | Комп’ютерні науки | Дніпровський інститут технологій\nМови\nУкраїнська — рідна, English — B2\nПроєкти\nRouteWatch — сервіс моніторингу затримок доставки.\nВиявляє повторні події та формує щоденний звіт для диспетчера.",
+      "gold": {
+        "name": [
+          "Тарас Мельник"
+        ],
+        "role": [
+          "Backend Developer"
+        ],
+        "location": [
+          "Дніпро"
+        ],
+        "email": [
+          "taras.m@example.org"
+        ],
+        "skills": [
+          "Python",
+          "Django",
+          "PostgreSQL",
+          "Docker",
+          "Redis",
+          "Git"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Тарас Мельник",
+            "line": 0,
+            "source": "rules"
+          }
+        ],
+        "role": [
+          {
+            "value": "Backend Developer",
+            "line": 1,
+            "source": "rules"
+          }
+        ],
+        "email": [
+          {
+            "value": "taras.m@example.org",
+            "line": 3,
+            "source": "rules"
+          }
+        ],
+        "phone": [
+          {
+            "value": "+12025550114",
+            "line": 3,
+            "source": "rules",
+            "raw": "+1 202 555 0114"
+          }
+        ],
+        "location": [
+          {
+            "value": "Дніпро",
+            "line": 2,
+            "source": "rules"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "Python",
+            "line": 5,
+            "source": "rules"
+          },
+          {
+            "value": "Django",
+            "line": 5,
+            "source": "rules"
+          },
+          {
+            "value": "PostgreSQL",
+            "line": 5,
+            "source": "rules"
+          },
+          {
+            "value": "Docker",
+            "line": 5,
+            "source": "rules"
+          },
+          {
+            "value": "Redis",
+            "line": 5,
+            "source": "rules"
+          },
+          {
+            "value": "Git",
+            "line": 5,
+            "source": "rules"
+          }
+        ],
+        "languages": [
+          {
+            "value": "Українська — рідна",
+            "line": 16,
+            "source": "rules"
+          },
+          {
+            "value": "English — B2",
+            "line": 16,
+            "source": "rules"
+          }
+        ],
+        "experience": [
+          {
+            "value": "02.2023 – 11.2025 | Backend Developer | Northline Labs",
+            "line": 7,
+            "source": "rules"
+          },
+          {
+            "value": "Розробив API для відстеження доставок у 14 містах.",
+            "line": 8,
+            "source": "rules"
+          },
+          {
+            "value": "Скоротив час відповіді сервісу з 480 до 190 мс завдяки кешуванню.",
+            "line": 9,
+            "source": "rules"
+          },
+          {
+            "value": "06.2021 – 01.2023 | Junior Developer | Orbit Parcel",
+            "line": 10,
+            "source": "rules"
+          },
+          {
+            "value": "Автоматизував звірку накладних і перевірку адрес.",
+            "line": 11,
+            "source": "rules"
+          },
+          {
+            "value": "Написав 86 інтеграційних тестів для модуля оплати.",
+            "line": 12,
+            "source": "rules"
+          }
+        ],
+        "education": [
+          {
+            "value": "2017–2021 | Комп’ютерні науки | Дніпровський інститут технологій",
+            "line": 14,
+            "source": "rules"
+          }
+        ],
+        "certificates": [],
+        "projects": [
+          {
+            "value": "RouteWatch — сервіс моніторингу затримок доставки.",
+            "line": 18,
+            "source": "rules"
+          },
+          {
+            "value": "Виявляє повторні події та формує щоденний звіт для диспетчера.",
+            "line": 19,
+            "source": "rules"
+          }
+        ]
+      },
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "seconds": 0.015
+    },
+    {
+      "sample": 1,
+      "mode": "simple",
+      "warnings": [],
+      "text": "Тарас Мельник\nBackend Developer\nМісто: Дніпро\ntaras.m@example.org   |   +1 202 555 0114\nНавички\nPython, Django, PostgreSQL, Docker, Redis, Git\nДосвід роботи\n02.2023 – 11.2025 | Backend Developer | Northline Labs\nРозробив API для відстеження доставок у 14 містах.\nСкоротив час відповіді сервісу з 480 до 190 мс завдяки кешуванню.\n06.2021 – 01.2023 | Junior Developer | Orbit Parcel\nАвтоматизував звірку накладних і перевірку адрес.\nНаписав 86 інтеграційних тестів для модуля оплати.\nОсвіта\n2017–2021 | Комп’ютерні науки | Дніпровський інститут технологій\nМови\nУкраїнська — рідна, English — B2\nПроєкти\nRouteWatch — сервіс моніторингу затримок доставки.\nВиявляє повторні події та формує щоденний звіт для диспетчера.",
+      "gold": {
+        "name": [
+          "Тарас Мельник"
+        ],
+        "role": [
+          "Backend Developer"
+        ],
+        "location": [
+          "Дніпро"
+        ],
+        "email": [
+          "taras.m@example.org"
+        ],
+        "skills": [
+          "Python",
+          "Django",
+          "PostgreSQL",
+          "Docker",
+          "Redis",
+          "Git"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Тарас Мельник",
+            "line": 0,
+            "source": "simple"
+          }
+        ],
+        "role": [],
+        "email": [
+          {
+            "value": "taras.m@example.org",
+            "line": 3,
+            "source": "simple"
+          }
+        ],
+        "phone": [
+          {
+            "value": "+12025550114",
+            "line": 3,
+            "source": "simple",
+            "raw": "+1 202 555 0114"
+          }
+        ],
+        "location": [
+          {
+            "value": "Дніпро",
+            "line": 2,
+            "source": "simple"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "Python",
+            "line": 5,
+            "source": "simple"
+          },
+          {
+            "value": "Django",
+            "line": 5,
+            "source": "simple"
+          },
+          {
+            "value": "PostgreSQL",
+            "line": 5,
+            "source": "simple"
+          },
+          {
+            "value": "Docker",
+            "line": 5,
+            "source": "simple"
+          },
+          {
+            "value": "Redis",
+            "line": 5,
+            "source": "simple"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 8,
+      "fp": 0,
+      "fn": 2,
+      "seconds": 4.172
+    },
+    {
+      "sample": 1,
+      "mode": "llm",
+      "warnings": [],
+      "text": "Тарас Мельник\nBackend Developer\nМісто: Дніпро\ntaras.m@example.org   |   +1 202 555 0114\nНавички\nPython, Django, PostgreSQL, Docker, Redis, Git\nДосвід роботи\n02.2023 – 11.2025 | Backend Developer | Northline Labs\nРозробив API для відстеження доставок у 14 містах.\nСкоротив час відповіді сервісу з 480 до 190 мс завдяки кешуванню.\n06.2021 – 01.2023 | Junior Developer | Orbit Parcel\nАвтоматизував звірку накладних і перевірку адрес.\nНаписав 86 інтеграційних тестів для модуля оплати.\nОсвіта\n2017–2021 | Комп’ютерні науки | Дніпровський інститут технологій\nМови\nУкраїнська — рідна, English — B2\nПроєкти\nRouteWatch — сервіс моніторингу затримок доставки.\nВиявляє повторні події та формує щоденний звіт для диспетчера.",
+      "gold": {
+        "name": [
+          "Тарас Мельник"
+        ],
+        "role": [
+          "Backend Developer"
+        ],
+        "location": [
+          "Дніпро"
+        ],
+        "email": [
+          "taras.m@example.org"
+        ],
+        "skills": [
+          "Python",
+          "Django",
+          "PostgreSQL",
+          "Docker",
+          "Redis",
+          "Git"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Тарас Мельник",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "Backend Developer",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "email": [
+          {
+            "value": "taras.m@example.org | +1 202 555 0114",
+            "line": 3,
+            "source": "llm"
+          }
+        ],
+        "phone": [
+          {
+            "value": "+12025550114",
+            "line": 3,
+            "source": "llm",
+            "raw": "+1 202 555 0114"
+          }
+        ],
+        "location": [
+          {
+            "value": "Дніпро",
+            "line": 2,
+            "source": "llm",
+            "raw": "Місто: Дніпро"
+          }
+        ],
+        "links": [
+          {
+            "value": "taras.m@example.org",
+            "line": 3,
+            "source": "llm"
+          }
+        ],
+        "skills": [
+          {
+            "value": "Python",
+            "line": 5,
+            "source": "llm"
+          },
+          {
+            "value": "Django",
+            "line": 5,
+            "source": "llm"
+          },
+          {
+            "value": "PostgreSQL",
+            "line": 5,
+            "source": "llm"
+          },
+          {
+            "value": "Docker",
+            "line": 5,
+            "source": "llm"
+          },
+          {
+            "value": "Redis",
+            "line": 5,
+            "source": "llm"
+          },
+          {
+            "value": "Git",
+            "line": 5,
+            "source": "llm"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": [
+          {
+            "value": "RouteWatch — сервіс моніторингу затримок доставки.",
+            "line": 18,
+            "source": "llm"
+          }
+        ]
+      },
+      "tp": 9,
+      "fp": 1,
+      "fn": 1,
+      "seconds": 3.844
+    },
+    {
+      "sample": 1,
+      "mode": "hybrid",
+      "warnings": [],
+      "text": "Тарас Мельник\nBackend Developer\nМісто: Дніпро\ntaras.m@example.org   |   +1 202 555 0114\nНавички\nPython, Django, PostgreSQL, Docker, Redis, Git\nДосвід роботи\n02.2023 – 11.2025 | Backend Developer | Northline Labs\nРозробив API для відстеження доставок у 14 містах.\nСкоротив час відповіді сервісу з 480 до 190 мс завдяки кешуванню.\n06.2021 – 01.2023 | Junior Developer | Orbit Parcel\nАвтоматизував звірку накладних і перевірку адрес.\nНаписав 86 інтеграційних тестів для модуля оплати.\nОсвіта\n2017–2021 | Комп’ютерні науки | Дніпровський інститут технологій\nМови\nУкраїнська — рідна, English — B2\nПроєкти\nRouteWatch — сервіс моніторингу затримок доставки.\nВиявляє повторні події та формує щоденний звіт для диспетчера.",
+      "gold": {
+        "name": [
+          "Тарас Мельник"
+        ],
+        "role": [
+          "Backend Developer"
+        ],
+        "location": [
+          "Дніпро"
+        ],
+        "email": [
+          "taras.m@example.org"
+        ],
+        "skills": [
+          "Python",
+          "Django",
+          "PostgreSQL",
+          "Docker",
+          "Redis",
+          "Git"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Тарас Мельник",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "Backend Developer",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "email": [
+          {
+            "value": "taras.m@example.org",
+            "line": 3,
+            "source": "rules"
+          }
+        ],
+        "phone": [
+          {
+            "value": "+12025550114",
+            "line": 3,
+            "source": "rules",
+            "raw": "+1 202 555 0114"
+          }
+        ],
+        "location": [
+          {
+            "value": "Дніпро",
+            "line": 2,
+            "source": "rules"
+          }
+        ],
+        "links": [
+          {
+            "value": "taras.m@example.org",
+            "line": 3,
+            "source": "llm"
+          }
+        ],
+        "skills": [
+          {
+            "value": "Python",
+            "line": 5,
+            "source": "rules"
+          },
+          {
+            "value": "Django",
+            "line": 5,
+            "source": "rules"
+          },
+          {
+            "value": "PostgreSQL",
+            "line": 5,
+            "source": "rules"
+          },
+          {
+            "value": "Docker",
+            "line": 5,
+            "source": "rules"
+          },
+          {
+            "value": "Redis",
+            "line": 5,
+            "source": "rules"
+          },
+          {
+            "value": "Git",
+            "line": 5,
+            "source": "rules"
+          }
+        ],
+        "languages": [
+          {
+            "value": "Українська — рідна",
+            "line": 16,
+            "source": "rules"
+          },
+          {
+            "value": "English — B2",
+            "line": 16,
+            "source": "rules"
+          }
+        ],
+        "experience": [
+          {
+            "value": "02.2023 – 11.2025 | Backend Developer | Northline Labs",
+            "line": 7,
+            "source": "rules"
+          },
+          {
+            "value": "Розробив API для відстеження доставок у 14 містах.",
+            "line": 8,
+            "source": "rules"
+          },
+          {
+            "value": "Скоротив час відповіді сервісу з 480 до 190 мс завдяки кешуванню.",
+            "line": 9,
+            "source": "rules"
+          },
+          {
+            "value": "06.2021 – 01.2023 | Junior Developer | Orbit Parcel",
+            "line": 10,
+            "source": "rules"
+          },
+          {
+            "value": "Автоматизував звірку накладних і перевірку адрес.",
+            "line": 11,
+            "source": "rules"
+          },
+          {
+            "value": "Написав 86 інтеграційних тестів для модуля оплати.",
+            "line": 12,
+            "source": "rules"
+          }
+        ],
+        "education": [
+          {
+            "value": "2017–2021 | Комп’ютерні науки | Дніпровський інститут технологій",
+            "line": 14,
+            "source": "rules"
+          }
+        ],
+        "certificates": [],
+        "projects": [
+          {
+            "value": "RouteWatch — сервіс моніторингу затримок доставки.",
+            "line": 18,
+            "source": "rules"
+          },
+          {
+            "value": "Виявляє повторні події та формує щоденний звіт для диспетчера.",
+            "line": 19,
+            "source": "rules"
+          }
+        ]
+      },
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "seconds": 2.969
+    },
+    {
+      "sample": 2,
+      "mode": "simple",
+      "warnings": [],
+      "text": "Maya Chen\nProduct Designer\nProfile\nI design ticketing tools for independent cinemas.\nI run field studies, prototype booking flows and\ntest them with visitors who use screen readers.\nExperience\nSenior Product Designer\nFrame Club  /  2023 – Present\nRedesigned seat selection for 18 venues.\nCut abandoned bookings by 16% in a pilot\nwith three independent cinemas.\nUX Designer\nBright Tickets  /  2020 – 2023\nInterviewed 24 box office staff and visitors.\nBuilt a library of 38 reusable components\nfor mobile and desktop checkout.\nEducation\nBA Interaction Design, 2016 – 2020\nWestbridge School of Art\nProjects\nOpen Seats — a tactile seating chart prototype\nfor small theatres.\nMC\nContact\nBristol, UK\nmaya@example.org\n+44 7700 900123\nhttps://example.org/maya\nSkills\nFigma\nPrototyping\nUser research\nDesign systems\nAccessibility\nLanguages\nEnglish — native\nMandarin — C1\nCertificates\nUX Research Methods\nStudio School, 2022",
+      "gold": {
+        "name": [
+          "Maya Chen"
+        ],
+        "role": [
+          "Product Designer"
+        ],
+        "location": [
+          "Bristol"
+        ],
+        "email": [
+          "maya@example.org"
+        ],
+        "skills": [
+          "Figma",
+          "Prototyping",
+          "User research",
+          "Design systems",
+          "Accessibility"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Maya Chen",
+            "line": 0,
+            "source": "simple"
+          }
+        ],
+        "role": [],
+        "email": [
+          {
+            "value": "maya@example.org",
+            "line": 26,
+            "source": "simple"
+          }
+        ],
+        "phone": [
+          {
+            "value": "+447700900123",
+            "line": 27,
+            "source": "simple",
+            "raw": "+44 7700 900123"
+          }
+        ],
+        "location": [
+          {
+            "value": "Bristol",
+            "line": 25,
+            "source": "simple",
+            "raw": "Bristol, UK"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "Figma",
+            "line": 30,
+            "source": "simple"
+          },
+          {
+            "value": "Prototyping",
+            "line": 31,
+            "source": "simple"
+          },
+          {
+            "value": "User research",
+            "line": 32,
+            "source": "simple"
+          },
+          {
+            "value": "Design systems",
+            "line": 33,
+            "source": "simple"
+          },
+          {
+            "value": "Accessibility",
+            "line": 34,
+            "source": "simple"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [
+          {
+            "value": "UX Research Methods",
+            "line": 39,
+            "source": "simple"
+          },
+          {
+            "value": "Studio School, 2022",
+            "line": 40,
+            "source": "simple"
+          }
+        ],
+        "projects": []
+      },
+      "tp": 8,
+      "fp": 0,
+      "fn": 1,
+      "seconds": 2.469
+    },
+    {
+      "sample": 2,
+      "mode": "llm",
+      "warnings": [],
+      "text": "Maya Chen\nProduct Designer\nProfile\nI design ticketing tools for independent cinemas.\nI run field studies, prototype booking flows and\ntest them with visitors who use screen readers.\nExperience\nSenior Product Designer\nFrame Club  /  2023 – Present\nRedesigned seat selection for 18 venues.\nCut abandoned bookings by 16% in a pilot\nwith three independent cinemas.\nUX Designer\nBright Tickets  /  2020 – 2023\nInterviewed 24 box office staff and visitors.\nBuilt a library of 38 reusable components\nfor mobile and desktop checkout.\nEducation\nBA Interaction Design, 2016 – 2020\nWestbridge School of Art\nProjects\nOpen Seats — a tactile seating chart prototype\nfor small theatres.\nMC\nContact\nBristol, UK\nmaya@example.org\n+44 7700 900123\nhttps://example.org/maya\nSkills\nFigma\nPrototyping\nUser research\nDesign systems\nAccessibility\nLanguages\nEnglish — native\nMandarin — C1\nCertificates\nUX Research Methods\nStudio School, 2022",
+      "gold": {
+        "name": [
+          "Maya Chen"
+        ],
+        "role": [
+          "Product Designer"
+        ],
+        "location": [
+          "Bristol"
+        ],
+        "email": [
+          "maya@example.org"
+        ],
+        "skills": [
+          "Figma",
+          "Prototyping",
+          "User research",
+          "Design systems",
+          "Accessibility"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Maya Chen",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "Product Designer",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "email": [
+          {
+            "value": "+44 7700 900123",
+            "line": 27,
+            "source": "llm"
+          }
+        ],
+        "phone": [
+          {
+            "value": "maya@example.org",
+            "line": 26,
+            "source": "llm"
+          }
+        ],
+        "location": [
+          {
+            "value": "Bristol",
+            "line": 25,
+            "source": "llm",
+            "raw": "Bristol, UK"
+          }
+        ],
+        "links": [
+          {
+            "value": "https://example.org/maya",
+            "line": 28,
+            "source": "llm"
+          }
+        ],
+        "skills": [
+          {
+            "value": "Figma",
+            "line": 30,
+            "source": "llm"
+          },
+          {
+            "value": "Prototyping",
+            "line": 31,
+            "source": "llm"
+          },
+          {
+            "value": "User research",
+            "line": 32,
+            "source": "llm"
+          },
+          {
+            "value": "Design systems",
+            "line": 33,
+            "source": "llm"
+          },
+          {
+            "value": "Accessibility",
+            "line": 34,
+            "source": "llm"
+          }
+        ],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [
+          {
+            "value": "UX Research Methods",
+            "line": 39,
+            "source": "llm"
+          },
+          {
+            "value": "Studio School, 2022",
+            "line": 40,
+            "source": "llm"
+          }
+        ],
+        "projects": []
+      },
+      "tp": 8,
+      "fp": 1,
+      "fn": 1,
+      "seconds": 2.672
+    },
+    {
+      "sample": 2,
+      "mode": "hybrid",
+      "warnings": [],
+      "text": "Maya Chen\nProduct Designer\nProfile\nI design ticketing tools for independent cinemas.\nI run field studies, prototype booking flows and\ntest them with visitors who use screen readers.\nExperience\nSenior Product Designer\nFrame Club  /  2023 – Present\nRedesigned seat selection for 18 venues.\nCut abandoned bookings by 16% in a pilot\nwith three independent cinemas.\nUX Designer\nBright Tickets  /  2020 – 2023\nInterviewed 24 box office staff and visitors.\nBuilt a library of 38 reusable components\nfor mobile and desktop checkout.\nEducation\nBA Interaction Design, 2016 – 2020\nWestbridge School of Art\nProjects\nOpen Seats — a tactile seating chart prototype\nfor small theatres.\nMC\nContact\nBristol, UK\nmaya@example.org\n+44 7700 900123\nhttps://example.org/maya\nSkills\nFigma\nPrototyping\nUser research\nDesign systems\nAccessibility\nLanguages\nEnglish — native\nMandarin — C1\nCertificates\nUX Research Methods\nStudio School, 2022",
+      "gold": {
+        "name": [
+          "Maya Chen"
+        ],
+        "role": [
+          "Product Designer"
+        ],
+        "location": [
+          "Bristol"
+        ],
+        "email": [
+          "maya@example.org"
+        ],
+        "skills": [
+          "Figma",
+          "Prototyping",
+          "User research",
+          "Design systems",
+          "Accessibility"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Maya Chen",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "Product Designer",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "email": [
+          {
+            "value": "maya@example.org",
+            "line": 26,
+            "source": "rules"
+          }
+        ],
+        "phone": [
+          {
+            "value": "+447700900123",
+            "line": 27,
+            "source": "rules",
+            "raw": "+44 7700 900123"
+          }
+        ],
+        "location": [
+          {
+            "value": "Bristol",
+            "line": 25,
+            "source": "rules",
+            "raw": "Bristol, UK"
+          }
+        ],
+        "links": [
+          {
+            "value": "https://example.org/maya",
+            "line": 28,
+            "source": "rules"
+          }
+        ],
+        "skills": [
+          {
+            "value": "Figma",
+            "line": 30,
+            "source": "rules"
+          },
+          {
+            "value": "Prototyping",
+            "line": 31,
+            "source": "rules"
+          },
+          {
+            "value": "User research",
+            "line": 32,
+            "source": "rules"
+          },
+          {
+            "value": "Design systems",
+            "line": 33,
+            "source": "rules"
+          },
+          {
+            "value": "Accessibility",
+            "line": 34,
+            "source": "rules"
+          }
+        ],
+        "languages": [
+          {
+            "value": "English — native",
+            "line": 36,
+            "source": "rules"
+          },
+          {
+            "value": "Mandarin — C1",
+            "line": 37,
+            "source": "rules"
+          }
+        ],
+        "experience": [
+          {
+            "value": "Senior Product Designer",
+            "line": 7,
+            "source": "rules"
+          },
+          {
+            "value": "Frame Club / 2023 – Present",
+            "line": 8,
+            "source": "rules"
+          },
+          {
+            "value": "Redesigned seat selection for 18 venues.",
+            "line": 9,
+            "source": "rules"
+          },
+          {
+            "value": "Cut abandoned bookings by 16% in a pilot",
+            "line": 10,
+            "source": "rules"
+          },
+          {
+            "value": "with three independent cinemas.",
+            "line": 11,
+            "source": "rules"
+          },
+          {
+            "value": "UX Designer",
+            "line": 12,
+            "source": "rules"
+          },
+          {
+            "value": "Bright Tickets / 2020 – 2023",
+            "line": 13,
+            "source": "rules"
+          },
+          {
+            "value": "Interviewed 24 box office staff and visitors.",
+            "line": 14,
+            "source": "rules"
+          },
+          {
+            "value": "Built a library of 38 reusable components",
+            "line": 15,
+            "source": "rules"
+          },
+          {
+            "value": "for mobile and desktop checkout.",
+            "line": 16,
+            "source": "rules"
+          }
+        ],
+        "education": [
+          {
+            "value": "BA Interaction Design, 2016 – 2020",
+            "line": 18,
+            "source": "rules"
+          },
+          {
+            "value": "Westbridge School of Art",
+            "line": 19,
+            "source": "rules"
+          }
+        ],
+        "certificates": [
+          {
+            "value": "UX Research Methods",
+            "line": 39,
+            "source": "rules"
+          },
+          {
+            "value": "Studio School, 2022",
+            "line": 40,
+            "source": "rules"
+          }
+        ],
+        "projects": [
+          {
+            "value": "Open Seats — a tactile seating chart prototype",
+            "line": 21,
+            "source": "rules"
+          },
+          {
+            "value": "for small theatres.",
+            "line": 22,
+            "source": "rules"
+          },
+          {
+            "value": "MC",
+            "line": 23,
+            "source": "rules"
+          }
+        ]
+      },
+      "tp": 9,
+      "fp": 0,
+      "fn": 0,
+      "seconds": 2.656
+    },
+    {
+      "sample": 2,
+      "mode": "rules",
+      "warnings": [],
+      "text": "Maya Chen\nProduct Designer\nProfile\nI design ticketing tools for independent cinemas.\nI run field studies, prototype booking flows and\ntest them with visitors who use screen readers.\nExperience\nSenior Product Designer\nFrame Club  /  2023 – Present\nRedesigned seat selection for 18 venues.\nCut abandoned bookings by 16% in a pilot\nwith three independent cinemas.\nUX Designer\nBright Tickets  /  2020 – 2023\nInterviewed 24 box office staff and visitors.\nBuilt a library of 38 reusable components\nfor mobile and desktop checkout.\nEducation\nBA Interaction Design, 2016 – 2020\nWestbridge School of Art\nProjects\nOpen Seats — a tactile seating chart prototype\nfor small theatres.\nMC\nContact\nBristol, UK\nmaya@example.org\n+44 7700 900123\nhttps://example.org/maya\nSkills\nFigma\nPrototyping\nUser research\nDesign systems\nAccessibility\nLanguages\nEnglish — native\nMandarin — C1\nCertificates\nUX Research Methods\nStudio School, 2022",
+      "gold": {
+        "name": [
+          "Maya Chen"
+        ],
+        "role": [
+          "Product Designer"
+        ],
+        "location": [
+          "Bristol"
+        ],
+        "email": [
+          "maya@example.org"
+        ],
+        "skills": [
+          "Figma",
+          "Prototyping",
+          "User research",
+          "Design systems",
+          "Accessibility"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Maya Chen",
+            "line": 0,
+            "source": "rules"
+          }
+        ],
+        "role": [
+          {
+            "value": "Product Designer",
+            "line": 1,
+            "source": "rules"
+          }
+        ],
+        "email": [
+          {
+            "value": "maya@example.org",
+            "line": 26,
+            "source": "rules"
+          }
+        ],
+        "phone": [
+          {
+            "value": "+447700900123",
+            "line": 27,
+            "source": "rules",
+            "raw": "+44 7700 900123"
+          }
+        ],
+        "location": [
+          {
+            "value": "Bristol",
+            "line": 25,
+            "source": "rules",
+            "raw": "Bristol, UK"
+          }
+        ],
+        "links": [
+          {
+            "value": "https://example.org/maya",
+            "line": 28,
+            "source": "rules"
+          }
+        ],
+        "skills": [
+          {
+            "value": "Figma",
+            "line": 30,
+            "source": "rules"
+          },
+          {
+            "value": "Prototyping",
+            "line": 31,
+            "source": "rules"
+          },
+          {
+            "value": "User research",
+            "line": 32,
+            "source": "rules"
+          },
+          {
+            "value": "Design systems",
+            "line": 33,
+            "source": "rules"
+          },
+          {
+            "value": "Accessibility",
+            "line": 34,
+            "source": "rules"
+          }
+        ],
+        "languages": [
+          {
+            "value": "English — native",
+            "line": 36,
+            "source": "rules"
+          },
+          {
+            "value": "Mandarin — C1",
+            "line": 37,
+            "source": "rules"
+          }
+        ],
+        "experience": [
+          {
+            "value": "Senior Product Designer",
+            "line": 7,
+            "source": "rules"
+          },
+          {
+            "value": "Frame Club / 2023 – Present",
+            "line": 8,
+            "source": "rules"
+          },
+          {
+            "value": "Redesigned seat selection for 18 venues.",
+            "line": 9,
+            "source": "rules"
+          },
+          {
+            "value": "Cut abandoned bookings by 16% in a pilot",
+            "line": 10,
+            "source": "rules"
+          },
+          {
+            "value": "with three independent cinemas.",
+            "line": 11,
+            "source": "rules"
+          },
+          {
+            "value": "UX Designer",
+            "line": 12,
+            "source": "rules"
+          },
+          {
+            "value": "Bright Tickets / 2020 – 2023",
+            "line": 13,
+            "source": "rules"
+          },
+          {
+            "value": "Interviewed 24 box office staff and visitors.",
+            "line": 14,
+            "source": "rules"
+          },
+          {
+            "value": "Built a library of 38 reusable components",
+            "line": 15,
+            "source": "rules"
+          },
+          {
+            "value": "for mobile and desktop checkout.",
+            "line": 16,
+            "source": "rules"
+          }
+        ],
+        "education": [
+          {
+            "value": "BA Interaction Design, 2016 – 2020",
+            "line": 18,
+            "source": "rules"
+          },
+          {
+            "value": "Westbridge School of Art",
+            "line": 19,
+            "source": "rules"
+          }
+        ],
+        "certificates": [
+          {
+            "value": "UX Research Methods",
+            "line": 39,
+            "source": "rules"
+          },
+          {
+            "value": "Studio School, 2022",
+            "line": 40,
+            "source": "rules"
+          }
+        ],
+        "projects": [
+          {
+            "value": "Open Seats — a tactile seating chart prototype",
+            "line": 21,
+            "source": "rules"
+          },
+          {
+            "value": "for small theatres.",
+            "line": 22,
+            "source": "rules"
+          },
+          {
+            "value": "MC",
+            "line": 23,
+            "source": "rules"
+          }
+        ]
+      },
+      "tp": 9,
+      "fp": 0,
+      "fn": 0,
+      "seconds": 0.0
+    },
+    {
+      "sample": 3,
+      "mode": "llm",
+      "warnings": [],
+      "text": "Ірина Бондар\nКоординаторка проєктів\nМісто: Чернівці\niryna.bondar@example.org\nПро мене\nОрганізовую освітні події для підлітків. За два роки провела\n36 майстер-класів у восьми громадах. Планую бюджет,\nузгоджую графіки викладачів та збираю відгуки учасників.\nДосвід роботи\n2022-2025 | Координаторка проєктів | Простір знань\nКерувала командою з 12 волонтерів.\nЗапустила щомісячну програму обміну книжками.\nОсвіта\n2018-2022 | Бакалавр соціології | Академія суспільних наук\nНавички\nExcel, Trello, Google Sheets, Canva\nМови\nУкраїнська — рідна, Польська — B2, Англійська — B1",
+      "gold": {
+        "name": [
+          "Ірина Бондар"
+        ],
+        "role": [
+          "Координаторка проєктів"
+        ],
+        "location": [
+          "Чернівці"
+        ],
+        "email": [
+          "iryna.bondar@example.org"
+        ],
+        "skills": [
+          "Excel",
+          "Trello",
+          "Google Sheets",
+          "Canva"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Ірина Бондар",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "Координаторка проєктів",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "email": [
+          {
+            "value": "iryna.bondar@example.org",
+            "line": 3,
+            "source": "llm"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Чернівці",
+            "line": 2,
+            "source": "llm"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "Запустила щомісячну програму обміну книжками",
+            "line": 11,
+            "source": "llm"
+          }
+        ],
+        "languages": [],
+        "experience": [
+          {
+            "value": "Керувала командою з 12 волонтерів",
+            "line": 10,
+            "source": "llm"
+          },
+          {
+            "value": "Запустила щомісячну програму обміну книжками",
+            "line": 11,
+            "source": "llm"
+          }
+        ],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 4,
+      "fp": 1,
+      "fn": 4,
+      "seconds": 3.454
+    },
+    {
+      "sample": 3,
+      "mode": "hybrid",
+      "warnings": [],
+      "text": "Ірина Бондар\nКоординаторка проєктів\nМісто: Чернівці\niryna.bondar@example.org\nПро мене\nОрганізовую освітні події для підлітків. За два роки провела\n36 майстер-класів у восьми громадах. Планую бюджет,\nузгоджую графіки викладачів та збираю відгуки учасників.\nДосвід роботи\n2022-2025 | Координаторка проєктів | Простір знань\nКерувала командою з 12 волонтерів.\nЗапустила щомісячну програму обміну книжками.\nОсвіта\n2018-2022 | Бакалавр соціології | Академія суспільних наук\nНавички\nExcel, Trello, Google Sheets, Canva\nМови\nУкраїнська — рідна, Польська — B2, Англійська — B1",
+      "gold": {
+        "name": [
+          "Ірина Бондар"
+        ],
+        "role": [
+          "Координаторка проєктів"
+        ],
+        "location": [
+          "Чернівці"
+        ],
+        "email": [
+          "iryna.bondar@example.org"
+        ],
+        "skills": [
+          "Excel",
+          "Trello",
+          "Google Sheets",
+          "Canva"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Ірина Бондар",
+            "line": 0,
+            "source": "llm"
+          }
+        ],
+        "role": [
+          {
+            "value": "Координаторка проєктів",
+            "line": 1,
+            "source": "llm"
+          }
+        ],
+        "email": [
+          {
+            "value": "iryna.bondar@example.org",
+            "line": 3,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Чернівці",
+            "line": 2,
+            "source": "rules"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "Excel",
+            "line": 15,
+            "source": "rules"
+          },
+          {
+            "value": "Trello",
+            "line": 15,
+            "source": "rules"
+          },
+          {
+            "value": "Google Sheets",
+            "line": 15,
+            "source": "rules"
+          },
+          {
+            "value": "Canva",
+            "line": 15,
+            "source": "rules"
+          }
+        ],
+        "languages": [
+          {
+            "value": "Українська — рідна",
+            "line": 17,
+            "source": "rules"
+          },
+          {
+            "value": "Польська — B2",
+            "line": 17,
+            "source": "rules"
+          },
+          {
+            "value": "Англійська — B1",
+            "line": 17,
+            "source": "rules"
+          }
+        ],
+        "experience": [
+          {
+            "value": "2022-2025 | Координаторка проєктів | Простір знань",
+            "line": 9,
+            "source": "rules"
+          },
+          {
+            "value": "Керувала командою з 12 волонтерів.",
+            "line": 10,
+            "source": "rules"
+          },
+          {
+            "value": "Запустила щомісячну програму обміну книжками.",
+            "line": 11,
+            "source": "rules"
+          }
+        ],
+        "education": [
+          {
+            "value": "2018-2022 | Бакалавр соціології | Академія суспільних наук",
+            "line": 13,
+            "source": "rules"
+          }
+        ],
+        "certificates": [],
+        "projects": [
+          {
+            "value": "36 майстер-класів у восьми громадах",
+            "line": 6,
+            "source": "llm"
+          }
+        ]
+      },
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "seconds": 3.5
+    },
+    {
+      "sample": 3,
+      "mode": "rules",
+      "warnings": [],
+      "text": "Ірина Бондар\nКоординаторка проєктів\nМісто: Чернівці\niryna.bondar@example.org\nПро мене\nОрганізовую освітні події для підлітків. За два роки провела\n36 майстер-класів у восьми громадах. Планую бюджет,\nузгоджую графіки викладачів та збираю відгуки учасників.\nДосвід роботи\n2022-2025 | Координаторка проєктів | Простір знань\nКерувала командою з 12 волонтерів.\nЗапустила щомісячну програму обміну книжками.\nОсвіта\n2018-2022 | Бакалавр соціології | Академія суспільних наук\nНавички\nExcel, Trello, Google Sheets, Canva\nМови\nУкраїнська — рідна, Польська — B2, Англійська — B1",
+      "gold": {
+        "name": [
+          "Ірина Бондар"
+        ],
+        "role": [
+          "Координаторка проєктів"
+        ],
+        "location": [
+          "Чернівці"
+        ],
+        "email": [
+          "iryna.bondar@example.org"
+        ],
+        "skills": [
+          "Excel",
+          "Trello",
+          "Google Sheets",
+          "Canva"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Ірина Бондар",
+            "line": 0,
+            "source": "rules"
+          }
+        ],
+        "role": [
+          {
+            "value": "Координаторка проєктів",
+            "line": 1,
+            "source": "rules"
+          }
+        ],
+        "email": [
+          {
+            "value": "iryna.bondar@example.org",
+            "line": 3,
+            "source": "rules"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Чернівці",
+            "line": 2,
+            "source": "rules"
+          }
+        ],
+        "links": [],
+        "skills": [
+          {
+            "value": "Excel",
+            "line": 15,
+            "source": "rules"
+          },
+          {
+            "value": "Trello",
+            "line": 15,
+            "source": "rules"
+          },
+          {
+            "value": "Google Sheets",
+            "line": 15,
+            "source": "rules"
+          },
+          {
+            "value": "Canva",
+            "line": 15,
+            "source": "rules"
+          }
+        ],
+        "languages": [
+          {
+            "value": "Українська — рідна",
+            "line": 17,
+            "source": "rules"
+          },
+          {
+            "value": "Польська — B2",
+            "line": 17,
+            "source": "rules"
+          },
+          {
+            "value": "Англійська — B1",
+            "line": 17,
+            "source": "rules"
+          }
+        ],
+        "experience": [
+          {
+            "value": "2022-2025 | Координаторка проєктів | Простір знань",
+            "line": 9,
+            "source": "rules"
+          },
+          {
+            "value": "Керувала командою з 12 волонтерів.",
+            "line": 10,
+            "source": "rules"
+          },
+          {
+            "value": "Запустила щомісячну програму обміну книжками.",
+            "line": 11,
+            "source": "rules"
+          }
+        ],
+        "education": [
+          {
+            "value": "2018-2022 | Бакалавр соціології | Академія суспільних наук",
+            "line": 13,
+            "source": "rules"
+          }
+        ],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "seconds": 0.0
+    },
+    {
+      "sample": 3,
+      "mode": "simple",
+      "warnings": [],
+      "text": "Ірина Бондар\nКоординаторка проєктів\nМісто: Чернівці\niryna.bondar@example.org\nПро мене\nОрганізовую освітні події для підлітків. За два роки провела\n36 майстер-класів у восьми громадах. Планую бюджет,\nузгоджую графіки викладачів та збираю відгуки учасників.\nДосвід роботи\n2022-2025 | Координаторка проєктів | Простір знань\nКерувала командою з 12 волонтерів.\nЗапустила щомісячну програму обміну книжками.\nОсвіта\n2018-2022 | Бакалавр соціології | Академія суспільних наук\nНавички\nExcel, Trello, Google Sheets, Canva\nМови\nУкраїнська — рідна, Польська — B2, Англійська — B1",
+      "gold": {
+        "name": [
+          "Ірина Бондар"
+        ],
+        "role": [
+          "Координаторка проєктів"
+        ],
+        "location": [
+          "Чернівці"
+        ],
+        "email": [
+          "iryna.bondar@example.org"
+        ],
+        "skills": [
+          "Excel",
+          "Trello",
+          "Google Sheets",
+          "Canva"
+        ]
+      },
+      "fields": {
+        "name": [
+          {
+            "value": "Ірина Бондар",
+            "line": 0,
+            "source": "simple"
+          }
+        ],
+        "role": [
+          {
+            "value": "Координаторка проєктів",
+            "line": 1,
+            "source": "simple"
+          }
+        ],
+        "email": [
+          {
+            "value": "iryna.bondar@example.org",
+            "line": 3,
+            "source": "simple"
+          }
+        ],
+        "phone": [],
+        "location": [
+          {
+            "value": "Чернівці",
+            "line": 2,
+            "source": "simple"
+          }
+        ],
+        "links": [],
+        "skills": [],
+        "languages": [],
+        "experience": [],
+        "education": [],
+        "certificates": [],
+        "projects": []
+      },
+      "tp": 4,
+      "fp": 0,
+      "fn": 4,
+      "seconds": 2.859
+    }
+  ]
+}
